@@ -1,5 +1,7 @@
 # Obituarios
 
+[GitHub repository](https://github.com/Dictadoor/obituarios) · [GitHub Pages](https://dictadoor.github.io/obituarios/)
+
 **Anticipated obituaries for everything in your repository that already has a death date.**
 
 Obituarios reads a repository and prints what is going to die, when, and where it is used: language runtimes (`Node 16`, `Python 3.8`), base images (`FROM node:16-alpine`), Lambda runtimes (`nodejs18.x`), CI runners (`ubuntu-20.04`), and AI models that providers retire (`text-davinci-003`). Every finding becomes an obituary card with a countdown — *dies in 94 days, used by 3 services* — and a migration plan you can hand to Kiro.

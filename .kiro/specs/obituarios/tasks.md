@@ -58,7 +58,7 @@
   - **Checkpoint — core complete:** `npm run typecheck && npm test` green. Commit `feat(core): pure core with contract tests green`.
   - _Requirements: 11.2, 12.2_
 
-- [ ] **8a. Publish the repository on GitHub (public, MIT, `.kiro/` visible)** — do this as soon as the core is green, then push after every task
+- [x] **8a. Publish the repository on GitHub (public, MIT, `.kiro/` visible)** — do this as soon as the core is green, then push after every task
   - Prerequisite: GitHub CLI installed and authenticated (`gh auth status`) **or** an empty public repository already created on github.com plus a remote URL. Never write tokens into files or commits.
   - With GitHub CLI, from the repo root: `gh repo create <github-user>/obituarios --public --description "Anticipated obituaries for your dependencies — Kiroween 2026 (Costume Contest)" --source=. --remote=origin --push`. Without it: `git remote add origin git@github.com:<github-user>/obituarios.git && git push -u origin main`.
   - Verify on the GitHub page: the About sidebar shows the **MIT** license, `.kiro/`, `AGENTS.md` and `tests/` are in the tree, and the **Actions** tab runs the `CI` workflow on `main` (typecheck + tests; it must be green once task 8 is done).
