@@ -66,7 +66,7 @@
   - Record the repository URL and the Pages URL in `README.md` (top) and in `docs/submission.md`.
   - _Requirements: 7.1, 12.3_
 
-- [ ] **9. Infrastructure adapters**
+- [x] **9. Infrastructure adapters**
   - `src/infra/github.ts`: `normalizeGithubUrl(url)` (tests in `tests/github.test.ts`), `downloadZipball({ owner, repo, ref, token, signal })` → `ArrayBuffer` using `fetch` with `Authorization` only to `api.github.com`, typed errors `GithubError { kind: 'not-found' | 'rate-limited' | 'unauthorized' | 'network' | 'too-large'; resetAt?: string }`; `unzipToFiles(buffer)` with `fflate.unzipSync`, stripping the leading `{owner}-{repo}-{sha}/` folder, rejecting > 60 MB or > 20 000 files, decoding text as UTF-8.
   - `src/infra/eol.ts`: `createEolClient({ fetch, storage, now })` with `getProduct(product)` → `{ cycles, origin: 'live' | 'cache' | 'snapshot', fetchedAt }`, `localStorage` cache `obituarios.eol.{product}` (24 h), snapshot fallback from `src/demo/eol-snapshot.json`, `getAll(products, onProgress)`.
   - `src/infra/files.ts`: `readZipFile(file)` and `readFolder(fileList)` → `SourceFile[]` (binary and > 1 MB files dropped here).

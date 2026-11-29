@@ -453,6 +453,7 @@ exit 0 always (never block the agent)
 | Decision | Alternatives rejected | Why |
 |---|---|---|
 | One zipball request + unzip in browser | GitHub Contents API per file | Unauthenticated limit is 60 requests/h; one download keeps the whole scan at 1 request |
+| Git tree fallback in the browser | External proxy | GitHub redirects the zipball to codeload.github.com, whose CORS policy disallows Pages origins. Browser scans fall back to the Git tree and relevant candidate files. Node uses the original zipball. |
 | Line-based parsing for YAML/Terraform | Full YAML parser | Avoids a dependency and handles SAM/Serverless/CFN/Terraform with the same regexes; false negatives are acceptable, false positives are not |
 | Pure core with injected IO | Fetch inside extractors | Same code in browser, CLI, MCP and tests; deterministic tests |
 | endoflife.date only for non-AI products | Scraping vendor pages | Public, stable, CORS-enabled, documented; vendor scraping is brittle and may be disallowed |
