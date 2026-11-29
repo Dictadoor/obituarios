@@ -36,7 +36,7 @@
   - Tests: `tests/extract.test.ts` (all 14 artifacts, exact `file:line` usages, edge cases) must pass.
   - _Requirements: 2.1–2.5_
 
-- [ ] **5. Evaluation**
+- [x] **5. Evaluation**
   - Create `src/core/evaluate.ts` with `evaluateArtifacts(artifacts, data, today)` implementing `design.md` → "Evaluation": exact cycle match then normalized match, status table, `supportDate`/`releaseDate`, `latestAliveCycle` (same language prefix for `aws-lambda`), `sourceUrl`, `reason` (`no-data` | `offline` | `unknown-cycle` | `no-date`), severity sort.
   - `ai-model` is evaluated from `models.ts`, never from `data`.
   - Tests: `tests/evaluate.test.ts`, third property in `tests/pbt.test.ts` must pass.

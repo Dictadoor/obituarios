@@ -73,7 +73,7 @@ describe('evaluateArtifacts on repo-ejemplo (P6, deterministic)', () => {
     ['ruby@3.0', 'dead'], ['ubuntu@20.04', 'dead'],
     ['aws-lambda@nodejs14.x', 'endangered'], ['aws-lambda@nodejs16.x', 'endangered'], ['aws-lambda@python3.8', 'endangered'],
     ['ai-model@text-davinci-003', 'dead'],
-    ['ai-model@gpt-3.5-turbo', 'unknown'], ['ai-model@claude-instant-1.2', 'unknown'],
+    ['ai-model@gpt-3.5-turbo', 'dead'], ['ai-model@claude-instant-1.2', 'dead'],
   ])('%s → %s', (k, status) => {
     expect(byKey.get(k)?.status, k).toBe(status)
   })
@@ -87,6 +87,9 @@ describe('evaluateArtifacts on repo-ejemplo (P6, deterministic)', () => {
     expect(byKey.get('nodejs@16')?.daysLeft).toBeLessThan(0)
     const model = byKey.get('ai-model@text-davinci-003')
     expect(model?.eol).toBe('2024-01-04')
+    expect(byKey.get('ai-model@claude-instant-1.2')?.eol).toBe('2024-11-06')
+    expect(byKey.get('ai-model@gpt-3.5-turbo')?.eol).toBe('2026-10-23')
+    expect(evaluateArtifacts([art('ai-model', 'ada-002')], {}, TODAY)[0]).toMatchObject({ status: 'unknown', reason: 'no-date' })
     expect(model?.sourceUrl).toMatch(/^https:/)
   })
 
