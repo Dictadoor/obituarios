@@ -1,0 +1,3214 @@
+{
+  "fetchedAt": "2026-11-29T08:28:27.014Z",
+  "data": {
+    "amazon-corretto": [
+      {
+        "cycle": "27",
+        "eol": "2027-04-30",
+        "releaseDate": "2026-09-17",
+        "lts": false,
+        "latest": "27.0.1.1.4"
+      },
+      {
+        "cycle": "26",
+        "eol": "2026-10-31",
+        "releaseDate": "2026-03-17",
+        "lts": false,
+        "latest": "26.0.2.11.1"
+      },
+      {
+        "cycle": "25",
+        "eol": "2032-10-31",
+        "releaseDate": "2025-09-17",
+        "lts": true,
+        "latest": "25.0.5.1.2"
+      },
+      {
+        "cycle": "24",
+        "eol": "2025-10-31",
+        "releaseDate": "2025-03-24",
+        "lts": false,
+        "latest": "24.0.2.12.1"
+      },
+      {
+        "cycle": "23",
+        "eol": "2025-04-30",
+        "releaseDate": "2024-09-18",
+        "lts": false,
+        "latest": "23.0.2.7.1"
+      },
+      {
+        "cycle": "22",
+        "eol": "2024-10-15",
+        "releaseDate": "2024-03-19",
+        "lts": false,
+        "latest": "22.0.2.9.1"
+      },
+      {
+        "cycle": "21",
+        "eol": "2030-10-31",
+        "releaseDate": "2023-08-21",
+        "lts": true,
+        "latest": "21.0.13.1.2"
+      },
+      {
+        "cycle": "20",
+        "eol": "2023-10-17",
+        "releaseDate": "2023-03-21",
+        "lts": false,
+        "latest": "20.0.2.10.1"
+      },
+      {
+        "cycle": "19",
+        "eol": "2023-04-19",
+        "releaseDate": "2022-08-17",
+        "lts": false,
+        "latest": "19.0.2.7.1"
+      },
+      {
+        "cycle": "18",
+        "eol": "2022-10-18",
+        "releaseDate": "2022-02-26",
+        "lts": false,
+        "latest": "18.0.2.9.1"
+      },
+      {
+        "cycle": "17",
+        "eol": "2029-10-31",
+        "releaseDate": "2021-08-24",
+        "lts": true,
+        "latest": "17.0.21.1.2"
+      },
+      {
+        "cycle": "16",
+        "eol": "2021-10-19",
+        "releaseDate": "2021-03-16",
+        "lts": false,
+        "latest": "16.0.2.7.1",
+        "link": "https://github.com/corretto/corretto-jdk/blob/release-__LATEST__/CHANGELOG.md"
+      },
+      {
+        "cycle": "15",
+        "eol": "2021-04-20",
+        "releaseDate": "2020-08-26",
+        "lts": false,
+        "latest": "15.0.2.7.1",
+        "link": "https://github.com/corretto/corretto-jdk/blob/216fca10a21d6a26ca2846d4ca2861ea644a7a1e/CHANGELOG.md#january-2021-critical-patch-update-corretto-version-150271"
+      },
+      {
+        "cycle": "11",
+        "eol": "2032-01-31",
+        "releaseDate": "2019-02-18",
+        "lts": true,
+        "latest": "11.0.33.1.1"
+      },
+      {
+        "cycle": "8",
+        "eol": "2030-12-31",
+        "releaseDate": "2019-01-31",
+        "lts": true,
+        "latest": "8.514.01.1"
+      }
+    ],
+    "amazon-linux": [
+      {
+        "cycle": "2023",
+        "eol": "2029-06-30",
+        "releaseDate": "2023-03-01",
+        "support": "2027-06-30",
+        "lts": false,
+        "latest": "2023.12.20261120.0",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/"
+      },
+      {
+        "cycle": "2",
+        "eol": "2026-06-30",
+        "releaseDate": "2018-06-26",
+        "support": "2026-06-30",
+        "lts": false,
+        "latest": "2.0.20261120.0",
+        "link": "https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/"
+      },
+      {
+        "cycle": "2018.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2018-04-25",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2018.03.0.20231218.0",
+        "link": "https://aws.amazon.com/amazon-linux-ami/2018.03-release-notes/"
+      },
+      {
+        "cycle": "2017.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2017-11-03",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2017.09.1.20180409",
+        "link": "https://aws.amazon.com/blogs/aws/now-available-amazon-linux-ami-2017-09/"
+      },
+      {
+        "cycle": "2017.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2017-04-07",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2017.03.1.20170812",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-inspector-update-assessment-reporting-proxy-support-and-more/"
+      },
+      {
+        "cycle": "2016.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2016-11-16",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2016.09.1.20161221",
+        "link": "https://aws.amazon.com/blogs/aws/now-available-amazon-linux-ami-2016-09/"
+      },
+      {
+        "cycle": "2016.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2016-03-22",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2016.03",
+        "link": "https://aws.amazon.com/amazon-linux-ami/2016.03-release-notes/"
+      },
+      {
+        "cycle": "2015.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2015-09-22",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2015.09",
+        "link": "https://aws.amazon.com/blogs/aws/now-available-amazon-linux-ami-2015-09/"
+      },
+      {
+        "cycle": "2015.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2015-03-24",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2015.03",
+        "link": "https://aws.amazon.com/blogs/aws/now-available-amazon-linux-ami-2015-03/"
+      },
+      {
+        "cycle": "2014.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2014-09-23",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2014.09",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-2014-09/"
+      },
+      {
+        "cycle": "2014.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2014-03-27",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2014.03",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-201403-is-now-available/"
+      },
+      {
+        "cycle": "2013.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2013-09-30",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2013.09",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-201309-now-available/"
+      },
+      {
+        "cycle": "2013.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2013-03-27",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2013.03",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-201303-now-available/"
+      },
+      {
+        "cycle": "2012.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2012-10-11",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2012.09",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-201209-now-available/"
+      },
+      {
+        "cycle": "2012.03",
+        "eol": "2023-12-31",
+        "releaseDate": "2012-03-28",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2012.03",
+        "link": "https://aws.amazon.com/blogs/aws/updated-amazon-linux-ami-201203-now-available/"
+      },
+      {
+        "cycle": "2011.09",
+        "eol": "2023-12-31",
+        "releaseDate": "2011-09-26",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2011.09",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-production-status-new-features/"
+      },
+      {
+        "cycle": "2010.11",
+        "eol": "2023-12-31",
+        "releaseDate": "2010-12-01",
+        "support": "2020-12-31",
+        "lts": false,
+        "latest": "2010.11",
+        "link": "https://aws.amazon.com/blogs/aws/amazon-linux-ami-2010111-released/"
+      }
+    ],
+    "aws-lambda": [
+      {
+        "cycle": "java17.al2023",
+        "eol": "2029-08-31",
+        "releaseDate": "2026-07-31",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-lambda-java-amazon-linux/"
+      },
+      {
+        "cycle": "java11.al2023",
+        "eol": "2029-08-31",
+        "releaseDate": "2026-07-31",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-lambda-java-amazon-linux/"
+      },
+      {
+        "cycle": "java8.al2023",
+        "eol": "2029-08-31",
+        "releaseDate": "2026-07-31",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-lambda-java-amazon-linux/"
+      },
+      {
+        "cycle": "ruby4.0",
+        "eol": "2029-05-31",
+        "releaseDate": "2026-04-30",
+        "support": "2029-03-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/04/aws-lambda-adds-ruby/"
+      },
+      {
+        "cycle": "dotnet10",
+        "eol": "2029-01-15",
+        "releaseDate": "2026-01-08",
+        "support": "2028-11-14",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/aws-lambda-dot-net-10/"
+      },
+      {
+        "cycle": "nodejs24.x",
+        "eol": "2028-07-01",
+        "releaseDate": "2025-11-25",
+        "support": "2028-04-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-lambda-nodejs-24/"
+      },
+      {
+        "cycle": "python3.14",
+        "eol": "2029-08-31",
+        "releaseDate": "2025-11-18",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2025/11/aws-lambda-python-314/"
+      },
+      {
+        "cycle": "java25",
+        "eol": "2029-08-31",
+        "releaseDate": "2025-11-14",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/fr/about-aws/whats-new/2025/11/aws-lambda-java-25/"
+      },
+      {
+        "cycle": "ruby3.4",
+        "eol": "2028-05-31",
+        "releaseDate": "2025-03-27",
+        "support": "2028-03-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2025/03/aws-lambda-support-ruby-3-4/"
+      },
+      {
+        "cycle": "dotnet9",
+        "eol": true,
+        "releaseDate": "2024-12-09",
+        "support": "2026-11-10",
+        "lts": false,
+        "link": "https://github.com/aws/aws-lambda-dotnet/blob/master/CHANGELOG.md#release-2024-12-09"
+      },
+      {
+        "cycle": "nodejs22.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2024-11-22",
+        "support": "2027-05-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2024/11/aws-lambda-support-nodejs-22/"
+      },
+      {
+        "cycle": "python3.13",
+        "eol": "2029-08-31",
+        "releaseDate": "2024-11-14",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2024/11/aws-lambda-support-python-313/"
+      },
+      {
+        "cycle": "ruby3.3",
+        "eol": "2027-08-31",
+        "releaseDate": "2024-04-04",
+        "support": "2027-03-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2024/04/aws-lambda-ruby-3-3/"
+      },
+      {
+        "cycle": "dotnet8",
+        "eol": "2027-08-31",
+        "releaseDate": "2024-02-22",
+        "support": "2026-11-10",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/introducing-the-net-8-runtime-for-aws-lambda/"
+      },
+      {
+        "cycle": "python3.12",
+        "eol": "2029-01-10",
+        "releaseDate": "2023-12-14",
+        "support": "2028-10-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2023/12/aws-lambda-support-python-3-12/"
+      },
+      {
+        "cycle": "java21",
+        "eol": "2029-08-31",
+        "releaseDate": "2023-11-17",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-lambda-support-java-21/"
+      },
+      {
+        "cycle": "nodejs20.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2023-11-15",
+        "support": "2026-04-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-20-x-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "provided.al2023",
+        "eol": "2029-08-31",
+        "releaseDate": "2023-11-10",
+        "support": "2029-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/introducing-the-amazon-linux-2023-runtime-for-aws-lambda/"
+      },
+      {
+        "cycle": "python3.11",
+        "eol": "2027-08-31",
+        "releaseDate": "2023-07-27",
+        "support": "2027-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/python-3-11-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "ruby3.2",
+        "eol": "2027-08-31",
+        "releaseDate": "2023-06-07",
+        "support": "2026-03-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/ruby-3-2-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "java17",
+        "eol": "2027-08-31",
+        "releaseDate": "2023-04-27",
+        "support": "2027-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/java-17-runtime-now-available-on-aws-lambda/"
+      },
+      {
+        "cycle": "python3.10",
+        "eol": "2027-08-31",
+        "releaseDate": "2023-04-18",
+        "support": "2026-10-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/python-3-10-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "nodejs18.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2022-11-18",
+        "support": "2025-09-01",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-18-x-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "dotnet7",
+        "eol": true,
+        "releaseDate": "2022-11-15",
+        "support": "2024-05-14",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/building-serverless-net-applications-on-aws-lambda-using-net-7/"
+      },
+      {
+        "cycle": "nodejs16.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2022-05-12",
+        "support": "2024-06-12",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-16-x-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "dotnet6",
+        "eol": "2027-08-31",
+        "releaseDate": "2022-02-24",
+        "support": "2024-12-20",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/introducing-the-net-6-runtime-for-aws-lambda/"
+      },
+      {
+        "cycle": "python3.9",
+        "eol": "2027-08-31",
+        "releaseDate": "2021-08-16",
+        "support": "2025-12-15",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/python-3-9-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "nodejs14.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2021-02-03",
+        "support": "2023-12-04",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-14-x-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "dotnet5.0",
+        "eol": true,
+        "releaseDate": "2020-12-02",
+        "support": "2022-05-10",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/developer/net-5-aws-lambda-support-with-container-images/"
+      },
+      {
+        "cycle": "java8.al2",
+        "eol": "2027-08-31",
+        "releaseDate": "2020-08-12",
+        "support": "2027-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2020/08/aws-lambda-supports-java-8/"
+      },
+      {
+        "cycle": "provided.al2",
+        "eol": "2027-08-31",
+        "releaseDate": "2020-08-12",
+        "support": "2026-07-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2020/08/aws-lambda-supports-custom-runtimes-amazon-linux-2/"
+      },
+      {
+        "cycle": "dotnetcore3.1",
+        "eol": "2023-05-03",
+        "releaseDate": "2020-03-31",
+        "support": "2023-04-03",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/announcing-aws-lambda-supports-for-net-core-3-1/"
+      },
+      {
+        "cycle": "ruby2.7",
+        "eol": "2027-08-31",
+        "releaseDate": "2020-02-19",
+        "support": "2023-12-07",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2020/02/aws-lambda-supports-ruby-2-7/"
+      },
+      {
+        "cycle": "nodejs12.x",
+        "eol": "2023-04-30",
+        "releaseDate": "2019-11-18",
+        "support": "2023-03-31",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-12-x-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "python3.8",
+        "eol": "2027-08-31",
+        "releaseDate": "2019-11-18",
+        "support": "2024-10-14",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/python-3-8-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "java11",
+        "eol": "2027-08-31",
+        "releaseDate": "2019-11-18",
+        "support": "2027-06-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/java-11-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "nodejs10.x",
+        "eol": "2022-02-14",
+        "releaseDate": "2019-05-15",
+        "support": "2021-07-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2019/05/aws_lambda_adds_support_for_node_js_v10/"
+      },
+      {
+        "cycle": "ruby2.5",
+        "eol": "2022-03-31",
+        "releaseDate": "2018-11-29",
+        "support": "2021-07-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/announcing-ruby-support-for-aws-lambda/"
+      },
+      {
+        "cycle": "provided",
+        "eol": "2027-08-31",
+        "releaseDate": "2018-11-29",
+        "support": "2024-01-08",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2018/11/aws-lambda-now-supports-custom-runtimes-and-layers/"
+      },
+      {
+        "cycle": "python3.7",
+        "eol": "2027-08-31",
+        "releaseDate": "2018-11-19",
+        "support": "2023-12-04",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/python-3-7-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "dotnetcore2.1",
+        "eol": "2022-04-13",
+        "releaseDate": "2018-07-09",
+        "support": "2022-01-05",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/developer/aws-lambda-net-core-2-1-support-released/"
+      },
+      {
+        "cycle": "nodejs8.10",
+        "eol": "2020-03-06",
+        "releaseDate": "2018-04-02",
+        "support": "2020-03-06",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-8-10-runtime-now-available-in-aws-lambda/"
+      },
+      {
+        "cycle": "dotnetcore2.0",
+        "eol": "2019-05-30",
+        "releaseDate": "2018-01-15",
+        "support": "2019-05-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/developer/aws-lambda-net-core-2-0-support-released/"
+      },
+      {
+        "cycle": "go1.x",
+        "eol": "2027-08-31",
+        "releaseDate": "2018-01-15",
+        "support": "2024-01-08",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/announcing-go-support-for-aws-lambda/"
+      },
+      {
+        "cycle": "nodejs4.3-edge",
+        "eol": "2020-04-30",
+        "releaseDate": "2017-07-17",
+        "support": "2020-03-05",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2017/07/lambda-at-edge-now-generally-available/"
+      },
+      {
+        "cycle": "python3.6",
+        "eol": "2022-08-29",
+        "releaseDate": "2017-04-18",
+        "support": "2022-07-18",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2017/04/aws-lambda-supports-python-3-6/"
+      },
+      {
+        "cycle": "nodejs6.10",
+        "eol": "2019-08-12",
+        "releaseDate": "2017-03-22",
+        "support": "2019-08-12",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2017/03/aws-lambda-supports-node-js-6-10/"
+      },
+      {
+        "cycle": "dotnetcore1.0",
+        "eol": "2019-07-30",
+        "releaseDate": "2016-12-01",
+        "support": "2019-06-27",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/announcing-c-sharp-support-for-aws-lambda/"
+      },
+      {
+        "cycle": "nodejs4.3",
+        "eol": "2020-03-05",
+        "releaseDate": "2016-04-07",
+        "support": "2020-03-05",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/compute/node-js-4-3-2-runtime-now-available-on-lambda/"
+      },
+      {
+        "cycle": "python2.7",
+        "eol": "2022-05-30",
+        "releaseDate": "2015-10-08",
+        "support": "2021-07-15",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2015/10/aws-lambda-supports-python-versioning-scheduled-jobs-and-5-minute-functions/"
+      },
+      {
+        "cycle": "java8",
+        "eol": "2027-08-31",
+        "releaseDate": "2015-06-15",
+        "support": "2024-01-08",
+        "lts": false,
+        "link": "https://aws.amazon.com/about-aws/whats-new/2015/06/aws-lambda-supports-java/"
+      },
+      {
+        "cycle": "nodejs",
+        "eol": "2016-10-31",
+        "releaseDate": "2014-11-13",
+        "support": "2016-08-30",
+        "lts": false,
+        "link": "https://aws.amazon.com/blogs/aws/run-code-cloud/"
+      }
+    ],
+    "centos": [
+      {
+        "cycle": "8",
+        "eol": "2021-12-31",
+        "releaseDate": "2019-09-24",
+        "support": "2021-12-31",
+        "lts": false,
+        "latest": "8 (2111)",
+        "link": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS8(2e)2111.html"
+      },
+      {
+        "cycle": "7",
+        "eol": "2024-06-30",
+        "releaseDate": "2014-07-07",
+        "support": "2020-08-06",
+        "lts": false,
+        "latest": "7 (2009)",
+        "link": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS7(2e)2009.html"
+      },
+      {
+        "cycle": "6",
+        "eol": "2020-11-30",
+        "releaseDate": "2011-07-10",
+        "support": "2017-05-10",
+        "lts": false,
+        "latest": "6.10",
+        "link": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS6(2e)10.html"
+      },
+      {
+        "cycle": "5",
+        "eol": "2017-03-31",
+        "releaseDate": "2007-04-12",
+        "support": "2014-01-31",
+        "lts": false,
+        "latest": "5.11",
+        "link": "https://wiki.centos.org/Manuals(2f)ReleaseNotes(2f)CentOS5(2e)11.html"
+      }
+    ],
+    "debian": [
+      {
+        "cycle": "13",
+        "eol": "2030-06-30",
+        "releaseDate": "2025-08-09",
+        "support": "2028-08-09",
+        "lts": false,
+        "latest": "13.8",
+        "link": "https://www.debian.org/News/2026/20261121"
+      },
+      {
+        "cycle": "12",
+        "eol": "2028-06-30",
+        "releaseDate": "2023-06-10",
+        "support": "2026-07-11",
+        "lts": false,
+        "latest": "12.15",
+        "link": "https://www.debian.org/News/2026/2026051602"
+      },
+      {
+        "cycle": "11",
+        "eol": "2026-08-31",
+        "releaseDate": "2021-08-14",
+        "support": "2024-08-14",
+        "lts": false,
+        "latest": "11.11",
+        "link": "https://lists.debian.org/debian-release/2024/06/msg00700.html"
+      },
+      {
+        "cycle": "10",
+        "eol": "2024-06-30",
+        "releaseDate": "2019-07-06",
+        "support": "2022-09-10",
+        "lts": false,
+        "latest": "10.13",
+        "link": "https://www.debian.org/News/2022/20220910"
+      },
+      {
+        "cycle": "9",
+        "eol": "2022-07-01",
+        "releaseDate": "2017-06-17",
+        "support": "2020-07-18",
+        "lts": false,
+        "latest": "9.13",
+        "link": "https://lists.debian.org/debian-announce/2017/msg00003.html"
+      },
+      {
+        "cycle": "8",
+        "eol": "2020-06-30",
+        "releaseDate": "2015-04-25",
+        "support": "2018-06-17",
+        "lts": false,
+        "latest": "8.11",
+        "link": "https://lists.debian.org/debian-announce/2015/msg00001.html"
+      },
+      {
+        "cycle": "7",
+        "eol": "2018-05-31",
+        "releaseDate": "2013-05-04",
+        "support": "2016-04-25",
+        "lts": false,
+        "latest": "7.11",
+        "link": "https://lists.debian.org/debian-announce/2013/msg00002.html"
+      },
+      {
+        "cycle": "6",
+        "eol": "2016-02-29",
+        "releaseDate": "2011-02-06",
+        "support": "2014-05-31",
+        "lts": false,
+        "latest": "6.0.10",
+        "link": "https://lists.debian.org/debian-announce/2011/msg00001.html"
+      },
+      {
+        "cycle": "5",
+        "eol": "2012-02-06",
+        "releaseDate": "2009-02-14",
+        "support": "2012-02-06",
+        "lts": false,
+        "latest": "5.0.10",
+        "link": "https://lists.debian.org/debian-announce/2009/msg00002.html"
+      },
+      {
+        "cycle": "4",
+        "eol": "2010-02-15",
+        "releaseDate": "2007-04-08",
+        "support": "2010-02-15",
+        "lts": false,
+        "latest": "4.0r9",
+        "link": "https://lists.debian.org/debian-announce/2007/msg00002.html"
+      },
+      {
+        "cycle": "3.1",
+        "eol": "2008-03-31",
+        "releaseDate": "2005-06-06",
+        "support": "2008-03-31",
+        "lts": false,
+        "latest": "3.1r8",
+        "link": "https://lists.debian.org/debian-announce/2005/msg00003.html"
+      },
+      {
+        "cycle": "3.0",
+        "eol": "2006-06-30",
+        "releaseDate": "2002-07-19",
+        "support": "2006-06-30",
+        "lts": false,
+        "latest": "3.0r6",
+        "link": "https://lists.debian.org/debian-announce/2002/msg00004.html"
+      },
+      {
+        "cycle": "2.2",
+        "eol": "2003-06-30",
+        "releaseDate": "2000-08-15",
+        "support": "2003-06-30",
+        "lts": false,
+        "latest": "2.2r7",
+        "link": "https://lists.debian.org/debian-announce/2000/msg00009.html"
+      },
+      {
+        "cycle": "2.1",
+        "eol": "2000-10-30",
+        "releaseDate": "1999-03-09",
+        "support": "2000-09-30",
+        "lts": false,
+        "latest": "2.1r5",
+        "link": "https://lists.debian.org/debian-announce/1999/msg00005.html"
+      },
+      {
+        "cycle": "2.0",
+        "eol": "1999-02-15",
+        "releaseDate": "1998-07-24",
+        "support": "1999-02-15",
+        "lts": false,
+        "latest": "2.0r5",
+        "link": "https://lists.debian.org/debian-announce/1998/msg00015.html"
+      },
+      {
+        "cycle": "1.3",
+        "eol": "1998-12-08",
+        "releaseDate": "1997-07-02",
+        "support": "1998-12-08",
+        "lts": false,
+        "latest": "1.3.1 r.6",
+        "link": "https://lists.debian.org/debian-announce/1997/msg00018.html"
+      },
+      {
+        "cycle": "1.2",
+        "eol": "1997-10-23",
+        "releaseDate": "1996-12-12",
+        "support": "1997-10-23",
+        "lts": false,
+        "latest": "1.2",
+        "link": "https://lists.debian.org/debian-announce/1996/msg00026.html"
+      },
+      {
+        "cycle": "1.1",
+        "eol": "1996-12-12",
+        "releaseDate": "1996-06-17",
+        "support": "1996-12-12",
+        "lts": false,
+        "latest": "1.1",
+        "link": "https://lists.debian.org/debian-announce/1996/msg00021.html"
+      }
+    ],
+    "dotnet": [
+      {
+        "cycle": "11",
+        "eol": "2028-11-14",
+        "releaseDate": "2026-11-10",
+        "lts": false,
+        "latest": "11.0.0"
+      },
+      {
+        "cycle": "10",
+        "eol": "2028-11-14",
+        "releaseDate": "2025-11-11",
+        "lts": true,
+        "latest": "10.0.15"
+      },
+      {
+        "cycle": "9",
+        "eol": "2026-11-10",
+        "releaseDate": "2024-11-12",
+        "lts": false,
+        "latest": "9.0.23"
+      },
+      {
+        "cycle": "8",
+        "eol": "2026-11-10",
+        "releaseDate": "2023-11-14",
+        "lts": true,
+        "latest": "8.0.34"
+      },
+      {
+        "cycle": "7",
+        "eol": "2024-05-14",
+        "releaseDate": "2022-11-08",
+        "lts": false,
+        "latest": "7.0.20"
+      },
+      {
+        "cycle": "6",
+        "eol": "2024-11-12",
+        "releaseDate": "2021-11-08",
+        "lts": true,
+        "latest": "6.0.36"
+      },
+      {
+        "cycle": "5",
+        "eol": "2022-05-10",
+        "releaseDate": "2020-11-10",
+        "lts": false,
+        "latest": "5.0.17"
+      },
+      {
+        "cycle": "3.1",
+        "eol": "2022-12-13",
+        "releaseDate": "2019-12-03",
+        "lts": true,
+        "latest": "3.1.32"
+      },
+      {
+        "cycle": "3.0",
+        "eol": "2020-03-03",
+        "releaseDate": "2019-09-23",
+        "lts": false,
+        "latest": "3.0.3"
+      },
+      {
+        "cycle": "2.2",
+        "eol": "2019-12-23",
+        "releaseDate": "2018-12-04",
+        "lts": false,
+        "latest": "2.2.8"
+      },
+      {
+        "cycle": "2.1",
+        "eol": "2021-08-21",
+        "releaseDate": "2018-05-30",
+        "lts": true,
+        "latest": "2.1.30"
+      },
+      {
+        "cycle": "2.0",
+        "eol": "2018-10-01",
+        "releaseDate": "2017-08-14",
+        "lts": false,
+        "latest": "2.0.9",
+        "link": "https://github.com/dotnet/core/blob/main/release-notes/2.0/2.0.9.md"
+      },
+      {
+        "cycle": "1.1",
+        "eol": "2019-06-27",
+        "releaseDate": "2016-11-16",
+        "lts": false,
+        "latest": "1.1.13"
+      },
+      {
+        "cycle": "1.0",
+        "eol": "2019-06-27",
+        "releaseDate": "2016-06-27",
+        "lts": false,
+        "latest": "1.0.16"
+      }
+    ],
+    "go": [
+      {
+        "cycle": "1.27",
+        "eol": false,
+        "releaseDate": "2026-08-19",
+        "lts": false,
+        "latest": "1.27.4",
+        "link": "https://go.dev/doc/go1.27"
+      },
+      {
+        "cycle": "1.26",
+        "eol": false,
+        "releaseDate": "2026-02-10",
+        "lts": false,
+        "latest": "1.26.11",
+        "link": "https://go.dev/doc/go1.26"
+      },
+      {
+        "cycle": "1.25",
+        "eol": "2026-08-19",
+        "releaseDate": "2025-08-12",
+        "lts": false,
+        "latest": "1.25.14"
+      },
+      {
+        "cycle": "1.24",
+        "eol": "2026-02-10",
+        "releaseDate": "2025-02-11",
+        "lts": false,
+        "latest": "1.24.13"
+      },
+      {
+        "cycle": "1.23",
+        "eol": "2025-08-12",
+        "releaseDate": "2024-08-13",
+        "lts": false,
+        "latest": "1.23.12"
+      },
+      {
+        "cycle": "1.22",
+        "eol": "2025-02-11",
+        "releaseDate": "2024-02-06",
+        "lts": false,
+        "latest": "1.22.12"
+      },
+      {
+        "cycle": "1.21",
+        "eol": "2024-08-13",
+        "releaseDate": "2023-08-08",
+        "lts": false,
+        "latest": "1.21.13"
+      },
+      {
+        "cycle": "1.20",
+        "eol": "2024-02-06",
+        "releaseDate": "2023-02-01",
+        "lts": false,
+        "latest": "1.20.14"
+      },
+      {
+        "cycle": "1.19",
+        "eol": "2023-09-06",
+        "releaseDate": "2022-08-02",
+        "lts": false,
+        "latest": "1.19.13"
+      },
+      {
+        "cycle": "1.18",
+        "eol": "2023-02-01",
+        "releaseDate": "2022-03-15",
+        "lts": false,
+        "latest": "1.18.10"
+      },
+      {
+        "cycle": "1.17",
+        "eol": "2022-08-02",
+        "releaseDate": "2021-08-16",
+        "lts": false,
+        "latest": "1.17.13"
+      },
+      {
+        "cycle": "1.16",
+        "eol": "2022-03-15",
+        "releaseDate": "2021-02-16",
+        "lts": false,
+        "latest": "1.16.15"
+      },
+      {
+        "cycle": "1.15",
+        "eol": "2021-08-16",
+        "releaseDate": "2020-08-11",
+        "lts": false,
+        "latest": "1.15.15"
+      },
+      {
+        "cycle": "1.14",
+        "eol": "2021-02-16",
+        "releaseDate": "2020-02-25",
+        "lts": false,
+        "latest": "1.14.15"
+      },
+      {
+        "cycle": "1.13",
+        "eol": "2020-08-11",
+        "releaseDate": "2019-09-03",
+        "lts": false,
+        "latest": "1.13.15"
+      },
+      {
+        "cycle": "1.12",
+        "eol": "2020-02-25",
+        "releaseDate": "2019-02-25",
+        "lts": false,
+        "latest": "1.12.17"
+      },
+      {
+        "cycle": "1.11",
+        "eol": "2019-09-03",
+        "releaseDate": "2018-08-24",
+        "lts": false,
+        "latest": "1.11.13"
+      },
+      {
+        "cycle": "1.10",
+        "eol": "2019-02-25",
+        "releaseDate": "2018-02-16",
+        "lts": false,
+        "latest": "1.10.8"
+      },
+      {
+        "cycle": "1.9",
+        "eol": "2018-08-24",
+        "releaseDate": "2017-08-24",
+        "lts": false,
+        "latest": "1.9.7"
+      },
+      {
+        "cycle": "1.8",
+        "eol": "2018-02-16",
+        "releaseDate": "2017-02-16",
+        "lts": false,
+        "latest": "1.8.7"
+      },
+      {
+        "cycle": "1.7",
+        "eol": "2017-08-24",
+        "releaseDate": "2016-08-15",
+        "lts": false,
+        "latest": "1.7.6"
+      },
+      {
+        "cycle": "1.6",
+        "eol": "2017-02-16",
+        "releaseDate": "2016-02-17",
+        "lts": false,
+        "latest": "1.6.4"
+      },
+      {
+        "cycle": "1.5",
+        "eol": "2016-08-15",
+        "releaseDate": "2015-08-19",
+        "lts": false,
+        "latest": "1.5.4"
+      },
+      {
+        "cycle": "1.4",
+        "eol": "2016-02-17",
+        "releaseDate": "2014-12-10",
+        "lts": false,
+        "latest": "1.4.3"
+      },
+      {
+        "cycle": "1.3",
+        "eol": "2015-08-19",
+        "releaseDate": "2014-06-18",
+        "lts": false,
+        "latest": "1.3.3"
+      },
+      {
+        "cycle": "1.2",
+        "eol": "2014-12-10",
+        "releaseDate": "2013-12-01",
+        "lts": false,
+        "latest": "1.2.2"
+      }
+    ],
+    "kubernetes": [
+      {
+        "cycle": "1.37",
+        "eol": "2027-10-28",
+        "releaseDate": "2026-08-26",
+        "support": "2027-08-28",
+        "lts": false,
+        "latest": "1.37.3"
+      },
+      {
+        "cycle": "1.36",
+        "eol": "2027-06-28",
+        "releaseDate": "2026-04-22",
+        "support": "2027-04-28",
+        "lts": false,
+        "latest": "1.36.7"
+      },
+      {
+        "cycle": "1.35",
+        "eol": "2027-02-28",
+        "releaseDate": "2025-12-17",
+        "support": "2026-12-28",
+        "lts": false,
+        "latest": "1.35.11"
+      },
+      {
+        "cycle": "1.34",
+        "eol": "2026-10-27",
+        "releaseDate": "2025-08-27",
+        "support": "2026-08-27",
+        "lts": false,
+        "latest": "1.34.13"
+      },
+      {
+        "cycle": "1.33",
+        "eol": "2026-06-28",
+        "releaseDate": "2025-04-23",
+        "support": "2026-04-28",
+        "lts": false,
+        "latest": "1.33.13"
+      },
+      {
+        "cycle": "1.32",
+        "eol": "2026-02-28",
+        "releaseDate": "2024-12-11",
+        "support": "2025-12-28",
+        "lts": false,
+        "latest": "1.32.13"
+      },
+      {
+        "cycle": "1.31",
+        "eol": "2025-11-11",
+        "releaseDate": "2024-08-13",
+        "support": "2025-08-28",
+        "lts": false,
+        "latest": "1.31.14"
+      },
+      {
+        "cycle": "1.30",
+        "eol": "2025-07-15",
+        "releaseDate": "2024-04-17",
+        "support": "2025-04-28",
+        "lts": false,
+        "latest": "1.30.14"
+      },
+      {
+        "cycle": "1.29",
+        "eol": "2025-02-28",
+        "releaseDate": "2023-12-13",
+        "support": "2024-12-28",
+        "lts": false,
+        "latest": "1.29.15"
+      },
+      {
+        "cycle": "1.28",
+        "eol": "2024-10-28",
+        "releaseDate": "2023-08-15",
+        "support": "2024-08-28",
+        "lts": false,
+        "latest": "1.28.15"
+      },
+      {
+        "cycle": "1.27",
+        "eol": "2024-06-28",
+        "releaseDate": "2023-04-11",
+        "support": "2024-04-28",
+        "lts": false,
+        "latest": "1.27.16"
+      },
+      {
+        "cycle": "1.26",
+        "eol": "2024-02-28",
+        "releaseDate": "2022-12-08",
+        "support": "2023-12-28",
+        "lts": false,
+        "latest": "1.26.15"
+      },
+      {
+        "cycle": "1.25",
+        "eol": "2023-10-27",
+        "releaseDate": "2022-08-23",
+        "support": "2023-08-27",
+        "lts": false,
+        "latest": "1.25.16"
+      },
+      {
+        "cycle": "1.24",
+        "eol": "2023-07-28",
+        "releaseDate": "2022-05-03",
+        "support": "2023-05-28",
+        "lts": false,
+        "latest": "1.24.17"
+      },
+      {
+        "cycle": "1.23",
+        "eol": "2023-02-28",
+        "releaseDate": "2021-12-07",
+        "support": "2022-12-28",
+        "lts": false,
+        "latest": "1.23.17"
+      },
+      {
+        "cycle": "1.22",
+        "eol": "2022-10-28",
+        "releaseDate": "2021-08-04",
+        "support": "2022-08-28",
+        "lts": false,
+        "latest": "1.22.17"
+      },
+      {
+        "cycle": "1.21",
+        "eol": "2022-06-28",
+        "releaseDate": "2021-04-08",
+        "support": "2022-04-28",
+        "lts": false,
+        "latest": "1.21.14"
+      },
+      {
+        "cycle": "1.20",
+        "eol": "2022-02-28",
+        "releaseDate": "2020-12-08",
+        "support": "2021-12-28",
+        "lts": false,
+        "latest": "1.20.15"
+      },
+      {
+        "cycle": "1.19",
+        "eol": "2021-10-28",
+        "releaseDate": "2020-08-26",
+        "support": "2021-08-28",
+        "lts": false,
+        "latest": "1.19.16"
+      },
+      {
+        "cycle": "1.18",
+        "eol": "2021-06-18",
+        "releaseDate": "2020-03-25",
+        "support": "2021-04-28",
+        "lts": false,
+        "latest": "1.18.20"
+      },
+      {
+        "cycle": "1.17",
+        "eol": "2020-12-25",
+        "releaseDate": "2019-12-07",
+        "support": false,
+        "lts": false,
+        "latest": "1.17.17"
+      },
+      {
+        "cycle": "1.16",
+        "eol": "2020-08-04",
+        "releaseDate": "2019-09-18",
+        "support": false,
+        "lts": false,
+        "latest": "1.16.15"
+      }
+    ],
+    "nginx": [
+      {
+        "cycle": "1.31",
+        "eol": false,
+        "releaseDate": "2026-05-13",
+        "lts": false,
+        "latest": "1.31.10",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.30",
+        "eol": false,
+        "releaseDate": "2026-04-14",
+        "lts": false,
+        "latest": "1.30.8"
+      },
+      {
+        "cycle": "1.29",
+        "eol": "2026-05-13",
+        "releaseDate": "2025-06-24",
+        "lts": false,
+        "latest": "1.29.8",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.28",
+        "eol": "2026-04-14",
+        "releaseDate": "2025-04-23",
+        "lts": false,
+        "latest": "1.28.3"
+      },
+      {
+        "cycle": "1.27",
+        "eol": "2025-06-24",
+        "releaseDate": "2024-05-28",
+        "lts": false,
+        "latest": "1.27.5",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.26",
+        "eol": "2025-04-23",
+        "releaseDate": "2024-04-23",
+        "lts": false,
+        "latest": "1.26.3"
+      },
+      {
+        "cycle": "1.25",
+        "eol": "2024-05-29",
+        "releaseDate": "2023-05-23",
+        "lts": false,
+        "latest": "1.25.5",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.24",
+        "eol": "2024-04-23",
+        "releaseDate": "2023-04-11",
+        "lts": false,
+        "latest": "1.24.0"
+      },
+      {
+        "cycle": "1.23",
+        "eol": "2023-05-23",
+        "releaseDate": "2022-06-21",
+        "lts": false,
+        "latest": "1.23.4",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.22",
+        "eol": "2023-04-11",
+        "releaseDate": "2022-05-24",
+        "lts": false,
+        "latest": "1.22.1"
+      },
+      {
+        "cycle": "1.21",
+        "eol": "2022-06-21",
+        "releaseDate": "2021-05-25",
+        "lts": false,
+        "latest": "1.21.6",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.20",
+        "eol": "2022-05-24",
+        "releaseDate": "2021-04-20",
+        "lts": false,
+        "latest": "1.20.2"
+      },
+      {
+        "cycle": "1.19",
+        "eol": "2021-05-25",
+        "releaseDate": "2020-05-26",
+        "lts": false,
+        "latest": "1.19.10",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.18",
+        "eol": "2021-04-20",
+        "releaseDate": "2020-04-21",
+        "lts": false,
+        "latest": "1.18.0"
+      },
+      {
+        "cycle": "1.17",
+        "eol": "2020-05-26",
+        "releaseDate": "2019-05-21",
+        "lts": false,
+        "latest": "1.17.10",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.16",
+        "eol": "2020-04-20",
+        "releaseDate": "2019-04-23",
+        "lts": false,
+        "latest": "1.16.1"
+      },
+      {
+        "cycle": "1.15",
+        "eol": "2019-05-21",
+        "releaseDate": "2018-06-05",
+        "lts": false,
+        "latest": "1.15.12",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.14",
+        "eol": "2019-04-23",
+        "releaseDate": "2018-04-17",
+        "lts": false,
+        "latest": "1.14.2"
+      },
+      {
+        "cycle": "1.13",
+        "eol": "2018-06-05",
+        "releaseDate": "2017-04-25",
+        "lts": false,
+        "latest": "1.13.12",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.12",
+        "eol": "2018-04-17",
+        "releaseDate": "2017-04-12",
+        "lts": false,
+        "latest": "1.12.2"
+      },
+      {
+        "cycle": "1.11",
+        "eol": "2017-04-25",
+        "releaseDate": "2016-05-24",
+        "lts": false,
+        "latest": "1.11.13",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.10",
+        "eol": "2017-04-12",
+        "releaseDate": "2016-04-26",
+        "lts": false,
+        "latest": "1.10.3"
+      },
+      {
+        "cycle": "1.9",
+        "eol": "2016-05-24",
+        "releaseDate": "2015-04-28",
+        "lts": false,
+        "latest": "1.9.15",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.8",
+        "eol": "2016-04-26",
+        "releaseDate": "2015-04-21",
+        "lts": false,
+        "latest": "1.8.1"
+      },
+      {
+        "cycle": "1.7",
+        "eol": "2015-04-28",
+        "releaseDate": "2014-04-24",
+        "lts": false,
+        "latest": "1.7.12",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.6",
+        "eol": "2015-04-21",
+        "releaseDate": "2014-04-24",
+        "lts": false,
+        "latest": "1.6.3"
+      },
+      {
+        "cycle": "1.5",
+        "eol": "2014-04-24",
+        "releaseDate": "2013-05-07",
+        "lts": false,
+        "latest": "1.5.13",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.4",
+        "eol": "2014-04-24",
+        "releaseDate": "2013-04-24",
+        "lts": false,
+        "latest": "1.4.7"
+      },
+      {
+        "cycle": "1.3",
+        "eol": "2013-05-07",
+        "releaseDate": "2012-05-15",
+        "lts": false,
+        "latest": "1.3.16",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.2",
+        "eol": "2013-04-24",
+        "releaseDate": "2012-04-23",
+        "lts": false,
+        "latest": "1.2.9"
+      },
+      {
+        "cycle": "1.1",
+        "eol": "2012-05-15",
+        "releaseDate": "2011-08-01",
+        "lts": false,
+        "latest": "1.1.19",
+        "link": "https://nginx.org/en/CHANGES"
+      },
+      {
+        "cycle": "1.0",
+        "eol": "2012-04-23",
+        "releaseDate": "2011-04-12",
+        "lts": false,
+        "latest": "1.0.15"
+      }
+    ],
+    "nodejs": [
+      {
+        "cycle": "26",
+        "eol": "2029-04-30",
+        "releaseDate": "2026-05-05",
+        "support": "2027-10-27",
+        "lts": "2026-10-28",
+        "latest": "26.13.1"
+      },
+      {
+        "cycle": "25",
+        "eol": "2026-06-01",
+        "releaseDate": "2025-10-15",
+        "support": "2026-04-01",
+        "lts": false,
+        "latest": "25.9.0"
+      },
+      {
+        "cycle": "24",
+        "eol": "2028-04-30",
+        "releaseDate": "2025-05-06",
+        "support": "2026-10-20",
+        "lts": "2025-10-28",
+        "latest": "24.22.3"
+      },
+      {
+        "cycle": "23",
+        "eol": "2025-06-01",
+        "releaseDate": "2024-10-16",
+        "support": "2025-04-01",
+        "lts": false,
+        "latest": "23.11.1"
+      },
+      {
+        "cycle": "22",
+        "eol": "2027-04-30",
+        "releaseDate": "2024-04-24",
+        "support": "2025-10-21",
+        "lts": "2024-10-29",
+        "latest": "22.23.5"
+      },
+      {
+        "cycle": "21",
+        "eol": "2024-06-01",
+        "releaseDate": "2023-10-17",
+        "support": "2024-04-01",
+        "lts": false,
+        "latest": "21.7.3"
+      },
+      {
+        "cycle": "20",
+        "eol": "2026-04-30",
+        "releaseDate": "2023-04-18",
+        "support": "2024-10-22",
+        "lts": "2023-10-24",
+        "latest": "20.20.2"
+      },
+      {
+        "cycle": "19",
+        "eol": "2023-06-01",
+        "releaseDate": "2022-10-18",
+        "support": "2023-04-01",
+        "lts": false,
+        "latest": "19.9.0"
+      },
+      {
+        "cycle": "18",
+        "eol": "2025-04-30",
+        "releaseDate": "2022-04-19",
+        "support": "2023-10-18",
+        "lts": "2022-10-25",
+        "latest": "18.20.8"
+      },
+      {
+        "cycle": "17",
+        "eol": "2022-06-01",
+        "releaseDate": "2021-10-19",
+        "support": "2022-04-01",
+        "lts": false,
+        "latest": "17.9.1"
+      },
+      {
+        "cycle": "16",
+        "eol": "2023-09-11",
+        "releaseDate": "2021-04-20",
+        "support": "2022-10-18",
+        "lts": "2021-10-26",
+        "latest": "16.20.2"
+      },
+      {
+        "cycle": "15",
+        "eol": "2021-06-01",
+        "releaseDate": "2020-10-20",
+        "support": "2021-04-01",
+        "lts": false,
+        "latest": "15.14.0"
+      },
+      {
+        "cycle": "14",
+        "eol": "2023-04-30",
+        "releaseDate": "2020-04-21",
+        "support": "2021-10-19",
+        "lts": "2020-10-27",
+        "latest": "14.21.3"
+      },
+      {
+        "cycle": "13",
+        "eol": "2020-06-01",
+        "releaseDate": "2019-10-22",
+        "support": "2020-04-01",
+        "lts": false,
+        "latest": "13.14.0"
+      },
+      {
+        "cycle": "12",
+        "eol": "2022-04-30",
+        "releaseDate": "2019-04-23",
+        "support": "2020-10-20",
+        "lts": "2019-10-21",
+        "latest": "12.22.12"
+      },
+      {
+        "cycle": "11",
+        "eol": "2019-06-30",
+        "releaseDate": "2018-10-23",
+        "support": "2019-04-01",
+        "lts": false,
+        "latest": "11.15.0"
+      },
+      {
+        "cycle": "10",
+        "eol": "2021-04-30",
+        "releaseDate": "2018-04-24",
+        "support": "2020-05-19",
+        "lts": "2018-10-30",
+        "latest": "10.24.1"
+      },
+      {
+        "cycle": "9",
+        "eol": "2018-06-30",
+        "releaseDate": "2017-10-31",
+        "support": "2018-06-30",
+        "lts": false,
+        "latest": "9.11.2"
+      },
+      {
+        "cycle": "8",
+        "eol": "2019-12-31",
+        "releaseDate": "2017-05-30",
+        "support": "2019-01-01",
+        "lts": "2017-10-31",
+        "latest": "8.17.0"
+      },
+      {
+        "cycle": "7",
+        "eol": "2017-06-30",
+        "releaseDate": "2016-10-25",
+        "support": "2017-06-30",
+        "lts": false,
+        "latest": "7.10.1"
+      },
+      {
+        "cycle": "6",
+        "eol": "2019-04-30",
+        "releaseDate": "2016-04-26",
+        "support": "2018-04-30",
+        "lts": "2016-10-18",
+        "latest": "6.17.1"
+      },
+      {
+        "cycle": "5",
+        "eol": "2016-06-30",
+        "releaseDate": "2015-10-30",
+        "support": "2016-06-30",
+        "lts": false,
+        "latest": "5.12.0"
+      },
+      {
+        "cycle": "4",
+        "eol": "2018-04-30",
+        "releaseDate": "2015-09-09",
+        "support": "2017-04-01",
+        "lts": "2015-10-01",
+        "latest": "4.9.1"
+      },
+      {
+        "cycle": "3",
+        "eol": true,
+        "releaseDate": "2015-08-04",
+        "support": false,
+        "lts": false,
+        "latest": "3.3.1",
+        "link": "https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_IOJS.md#__LATEST__"
+      },
+      {
+        "cycle": "2",
+        "eol": true,
+        "releaseDate": "2015-05-04",
+        "support": false,
+        "lts": false,
+        "latest": "2.5.0",
+        "link": "https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_IOJS.md#__LATEST__"
+      },
+      {
+        "cycle": "1",
+        "eol": true,
+        "releaseDate": "2015-01-20",
+        "support": false,
+        "lts": false,
+        "latest": "1.8.4",
+        "link": "https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_IOJS.md#__LATEST__"
+      }
+    ],
+    "oracle-jdk": [
+      {
+        "cycle": "27",
+        "eol": "2027-03-31",
+        "releaseDate": "2026-09-15",
+        "lts": false,
+        "latest": "27.0.1.0.3",
+        "link": "https://www.oracle.com/java/technologies/javase/27all-relnotes.html"
+      },
+      {
+        "cycle": "26",
+        "eol": "2026-09-18",
+        "releaseDate": "2026-03-17",
+        "lts": false,
+        "latest": "26.0.2.1",
+        "link": "https://www.oracle.com/java/technologies/javase/26all-relnotes.html"
+      },
+      {
+        "cycle": "25",
+        "eol": "2030-09-30",
+        "releaseDate": "2025-09-16",
+        "lts": true,
+        "latest": "25.0.5.0.3",
+        "link": "https://www.oracle.com/java/technologies/javase/25all-relnotes.html"
+      },
+      {
+        "cycle": "24",
+        "eol": "2025-09-16",
+        "releaseDate": "2025-03-18",
+        "lts": false,
+        "latest": "24.0.2",
+        "link": "https://www.oracle.com/java/technologies/javase/24all-relnotes.html"
+      },
+      {
+        "cycle": "23",
+        "eol": "2025-03-18",
+        "releaseDate": "2024-09-17",
+        "lts": false,
+        "latest": "23.0.2",
+        "link": "https://www.oracle.com/java/technologies/javase/23all-relnotes.html"
+      },
+      {
+        "cycle": "22",
+        "eol": "2024-09-17",
+        "releaseDate": "2024-03-19",
+        "lts": false,
+        "latest": "22.0.2"
+      },
+      {
+        "cycle": "21",
+        "eol": "2028-09-30",
+        "releaseDate": "2023-09-19",
+        "lts": true,
+        "latest": "21.0.13.0.3"
+      },
+      {
+        "cycle": "20",
+        "eol": "2023-09-19",
+        "releaseDate": "2023-03-21",
+        "lts": false,
+        "latest": "20.0.2"
+      },
+      {
+        "cycle": "19",
+        "eol": "2023-03-21",
+        "releaseDate": "2022-09-20",
+        "lts": false,
+        "latest": "19.0.2"
+      },
+      {
+        "cycle": "18",
+        "eol": "2022-09-20",
+        "releaseDate": "2022-03-22",
+        "lts": false,
+        "latest": "18.0.2.1"
+      },
+      {
+        "cycle": "17",
+        "eol": "2026-09-30",
+        "releaseDate": "2021-09-14",
+        "lts": true,
+        "latest": "17.0.21.0.3"
+      },
+      {
+        "cycle": "16",
+        "eol": "2021-09-14",
+        "releaseDate": "2021-03-16",
+        "lts": false,
+        "latest": "16.0.2"
+      },
+      {
+        "cycle": "15",
+        "eol": "2021-03-16",
+        "releaseDate": "2020-09-15",
+        "lts": false,
+        "latest": "15.0.2"
+      },
+      {
+        "cycle": "14",
+        "eol": "2020-09-16",
+        "releaseDate": "2020-03-17",
+        "lts": false,
+        "latest": "14.0.2"
+      },
+      {
+        "cycle": "13",
+        "eol": "2020-03-17",
+        "releaseDate": "2019-09-17",
+        "lts": false,
+        "latest": "13.0.2"
+      },
+      {
+        "cycle": "12",
+        "eol": "2019-09-17",
+        "releaseDate": "2019-03-19",
+        "lts": false,
+        "latest": "12.0.2"
+      },
+      {
+        "cycle": "11",
+        "eol": "2023-09-30",
+        "releaseDate": "2018-09-25",
+        "lts": true,
+        "latest": "11.0.33.0.3"
+      },
+      {
+        "cycle": "10",
+        "eol": "2018-09-25",
+        "releaseDate": "2018-03-20",
+        "lts": false,
+        "latest": "10.0.2"
+      },
+      {
+        "cycle": "9",
+        "eol": "2018-03-20",
+        "releaseDate": "2017-09-21",
+        "lts": false,
+        "latest": "9.0.4"
+      },
+      {
+        "cycle": "8",
+        "eol": "2022-03-31",
+        "releaseDate": "2014-03-18",
+        "lts": true,
+        "latest": "8u511b33"
+      },
+      {
+        "cycle": "7",
+        "eol": "2019-07-31",
+        "releaseDate": "2011-07-11",
+        "lts": true,
+        "latest": "7u351",
+        "link": "https://www.oracle.com/java/technologies/javase/7-support-relnotes.html#R170_351"
+      },
+      {
+        "cycle": "6",
+        "eol": "2018-12-31",
+        "releaseDate": "2006-12-12",
+        "lts": false,
+        "latest": "6u211",
+        "link": "https://www.oracle.com/java/technologies/javase/6u211-relnotes.html"
+      },
+      {
+        "cycle": "5",
+        "eol": "2009-10-30",
+        "releaseDate": "2004-09-30",
+        "lts": false,
+        "latest": "5.0u85",
+        "link": "https://www.oracle.com/java/technologies/javase/advancedv5-support-relnotes.html"
+      },
+      {
+        "cycle": "1.4",
+        "eol": "2008-10-30",
+        "releaseDate": "2002-02-13",
+        "lts": false,
+        "latest": "1.4.2_42",
+        "link": "https://www.oracle.com/java/technologies/javase/advanced-v142-support-relnotes.html"
+      },
+      {
+        "cycle": "1.3",
+        "eol": "2006-03-31",
+        "releaseDate": "2000-05-08",
+        "lts": false,
+        "latest": "1.3.1_32",
+        "link": "https://www.oracle.com/java/technologies/javase/releasenote-v131.html"
+      },
+      {
+        "cycle": "1.2",
+        "eol": "2003-11-30",
+        "releaseDate": "1998-12-04",
+        "lts": false,
+        "latest": "1.2.2_18",
+        "link": "https://web.archive.org/web/20080410071627/http://java.sun.com/products/archive/eol.policy.html"
+      },
+      {
+        "cycle": "1.1",
+        "eol": "2002-10-09",
+        "releaseDate": "1997-02-18",
+        "lts": false,
+        "latest": "1.1.8_010"
+      },
+      {
+        "cycle": "1.0",
+        "eol": "1996-05-07",
+        "releaseDate": "1996-01-23",
+        "lts": false,
+        "latest": "1.0.2"
+      }
+    ],
+    "php": [
+      {
+        "cycle": "8.6",
+        "eol": "2030-12-31",
+        "releaseDate": "2026-11-19",
+        "support": "2028-12-31",
+        "lts": false,
+        "latest": "8.6.0"
+      },
+      {
+        "cycle": "8.5",
+        "eol": "2029-12-31",
+        "releaseDate": "2025-11-20",
+        "support": "2027-12-31",
+        "lts": false,
+        "latest": "8.5.13"
+      },
+      {
+        "cycle": "8.4",
+        "eol": "2028-12-31",
+        "releaseDate": "2024-11-21",
+        "support": "2026-12-31",
+        "lts": false,
+        "latest": "8.4.28"
+      },
+      {
+        "cycle": "8.3",
+        "eol": "2027-12-31",
+        "releaseDate": "2023-11-23",
+        "support": "2025-12-31",
+        "lts": false,
+        "latest": "8.3.37"
+      },
+      {
+        "cycle": "8.2",
+        "eol": "2026-12-31",
+        "releaseDate": "2022-12-08",
+        "support": "2024-12-31",
+        "lts": false,
+        "latest": "8.2.36"
+      },
+      {
+        "cycle": "8.1",
+        "eol": "2025-12-31",
+        "releaseDate": "2021-11-25",
+        "support": "2023-11-25",
+        "lts": false,
+        "latest": "8.1.34"
+      },
+      {
+        "cycle": "8.0",
+        "eol": "2023-11-26",
+        "releaseDate": "2020-11-26",
+        "support": "2022-11-26",
+        "lts": false,
+        "latest": "8.0.30"
+      },
+      {
+        "cycle": "7.4",
+        "eol": "2022-11-28",
+        "releaseDate": "2019-11-28",
+        "support": "2021-11-28",
+        "lts": false,
+        "latest": "7.4.33"
+      },
+      {
+        "cycle": "7.3",
+        "eol": "2021-12-06",
+        "releaseDate": "2018-12-06",
+        "support": "2020-12-06",
+        "lts": false,
+        "latest": "7.3.33"
+      },
+      {
+        "cycle": "7.2",
+        "eol": "2020-11-30",
+        "releaseDate": "2017-11-30",
+        "support": "2019-11-30",
+        "lts": false,
+        "latest": "7.2.34"
+      },
+      {
+        "cycle": "7.1",
+        "eol": "2019-12-01",
+        "releaseDate": "2016-12-01",
+        "support": "2018-12-01",
+        "lts": false,
+        "latest": "7.1.33"
+      },
+      {
+        "cycle": "7.0",
+        "eol": "2019-01-10",
+        "releaseDate": "2015-12-03",
+        "support": "2018-01-04",
+        "lts": false,
+        "latest": "7.0.33"
+      },
+      {
+        "cycle": "5.6",
+        "eol": "2018-12-31",
+        "releaseDate": "2014-08-28",
+        "support": "2017-01-19",
+        "lts": false,
+        "latest": "5.6.40"
+      },
+      {
+        "cycle": "5.5",
+        "eol": "2016-07-21",
+        "releaseDate": "2013-06-20",
+        "support": "2015-07-10",
+        "lts": false,
+        "latest": "5.5.38"
+      },
+      {
+        "cycle": "5.4",
+        "eol": "2015-09-14",
+        "releaseDate": "2012-03-01",
+        "support": "2014-09-14",
+        "lts": false,
+        "latest": "5.4.45"
+      },
+      {
+        "cycle": "5.3",
+        "eol": "2014-08-14",
+        "releaseDate": "2009-06-30",
+        "support": "2011-06-30",
+        "lts": false,
+        "latest": "5.3.29"
+      },
+      {
+        "cycle": "5.2",
+        "eol": "2011-01-06",
+        "releaseDate": "2006-11-02",
+        "support": "2008-11-02",
+        "lts": false,
+        "latest": "5.2.17"
+      },
+      {
+        "cycle": "5.1",
+        "eol": "2006-08-24",
+        "releaseDate": "2005-11-24",
+        "support": "2006-08-24",
+        "lts": false,
+        "latest": "5.1.6"
+      },
+      {
+        "cycle": "4.4",
+        "eol": "2008-08-07",
+        "releaseDate": "2005-07-11",
+        "support": "2007-12-31",
+        "lts": false,
+        "latest": "4.4.9"
+      },
+      {
+        "cycle": "5.0",
+        "eol": "2005-09-05",
+        "releaseDate": "2004-07-13",
+        "support": "2005-09-05",
+        "lts": false,
+        "latest": "5.0.5"
+      },
+      {
+        "cycle": "4.3",
+        "eol": "2005-03-31",
+        "releaseDate": "2002-12-27",
+        "support": "2005-03-31",
+        "lts": false,
+        "latest": "4.3.11"
+      },
+      {
+        "cycle": "4.2",
+        "eol": "2002-09-06",
+        "releaseDate": "2002-04-22",
+        "support": "2002-09-06",
+        "lts": false,
+        "latest": "4.2.3"
+      },
+      {
+        "cycle": "4.1",
+        "eol": "2002-03-12",
+        "releaseDate": "2001-12-10",
+        "support": "2002-03-12",
+        "lts": false,
+        "latest": "4.1.2"
+      },
+      {
+        "cycle": "4.0",
+        "eol": "2001-06-23",
+        "releaseDate": "2000-05-22",
+        "support": "2001-06-23",
+        "lts": false,
+        "latest": "4.0.6"
+      }
+    ],
+    "postgresql": [
+      {
+        "cycle": "19",
+        "eol": "2031-11-19",
+        "releaseDate": "2026-11-19",
+        "lts": false,
+        "latest": "19.0"
+      },
+      {
+        "cycle": "18",
+        "eol": "2030-11-14",
+        "releaseDate": "2025-09-25",
+        "lts": false,
+        "latest": "18.7"
+      },
+      {
+        "cycle": "17",
+        "eol": "2029-11-08",
+        "releaseDate": "2024-09-26",
+        "lts": false,
+        "latest": "17.12"
+      },
+      {
+        "cycle": "16",
+        "eol": "2028-11-09",
+        "releaseDate": "2023-09-14",
+        "lts": false,
+        "latest": "16.16"
+      },
+      {
+        "cycle": "15",
+        "eol": "2027-11-11",
+        "releaseDate": "2022-10-13",
+        "lts": false,
+        "latest": "15.20"
+      },
+      {
+        "cycle": "14",
+        "eol": "2026-11-12",
+        "releaseDate": "2021-09-30",
+        "lts": false,
+        "latest": "14.25"
+      },
+      {
+        "cycle": "13",
+        "eol": "2025-11-13",
+        "releaseDate": "2020-09-24",
+        "lts": false,
+        "latest": "13.23"
+      },
+      {
+        "cycle": "12",
+        "eol": "2024-11-21",
+        "releaseDate": "2019-10-03",
+        "lts": false,
+        "latest": "12.22"
+      },
+      {
+        "cycle": "11",
+        "eol": "2023-11-09",
+        "releaseDate": "2018-10-18",
+        "lts": false,
+        "latest": "11.22"
+      },
+      {
+        "cycle": "10",
+        "eol": "2022-11-10",
+        "releaseDate": "2017-10-05",
+        "lts": false,
+        "latest": "10.23"
+      },
+      {
+        "cycle": "9.6",
+        "eol": "2021-11-11",
+        "releaseDate": "2016-09-29",
+        "lts": false,
+        "latest": "9.6.24"
+      },
+      {
+        "cycle": "9.5",
+        "eol": "2021-02-11",
+        "releaseDate": "2016-01-07",
+        "lts": false,
+        "latest": "9.5.25"
+      },
+      {
+        "cycle": "9.4",
+        "eol": "2020-02-13",
+        "releaseDate": "2014-12-18",
+        "lts": false,
+        "latest": "9.4.26"
+      },
+      {
+        "cycle": "9.3",
+        "eol": "2018-11-08",
+        "releaseDate": "2013-09-09",
+        "lts": false,
+        "latest": "9.3.25"
+      },
+      {
+        "cycle": "9.2",
+        "eol": "2017-11-09",
+        "releaseDate": "2012-09-10",
+        "lts": false,
+        "latest": "9.2.24"
+      },
+      {
+        "cycle": "9.1",
+        "eol": "2016-10-27",
+        "releaseDate": "2011-09-12",
+        "lts": false,
+        "latest": "9.1.24"
+      },
+      {
+        "cycle": "9.0",
+        "eol": "2015-10-08",
+        "releaseDate": "2010-09-20",
+        "lts": false,
+        "latest": "9.0.23"
+      },
+      {
+        "cycle": "8.4",
+        "eol": "2014-07-24",
+        "releaseDate": "2009-07-01",
+        "lts": false,
+        "latest": "8.4.22"
+      },
+      {
+        "cycle": "8.3",
+        "eol": "2013-02-07",
+        "releaseDate": "2008-02-04",
+        "lts": false,
+        "latest": "8.3.23"
+      },
+      {
+        "cycle": "8.2",
+        "eol": "2011-12-05",
+        "releaseDate": "2006-12-05",
+        "lts": false,
+        "latest": "8.2.23"
+      },
+      {
+        "cycle": "8.1",
+        "eol": "2010-11-08",
+        "releaseDate": "2005-11-08",
+        "lts": false,
+        "latest": "8.1.23"
+      },
+      {
+        "cycle": "8.0",
+        "eol": "2010-10-01",
+        "releaseDate": "2005-01-19",
+        "lts": false,
+        "latest": "8.0.26"
+      },
+      {
+        "cycle": "7.4",
+        "eol": "2010-10-01",
+        "releaseDate": "2003-11-17",
+        "lts": false,
+        "latest": "7.4.30"
+      },
+      {
+        "cycle": "7.3",
+        "eol": "2007-11-27",
+        "releaseDate": "2002-11-27",
+        "lts": false,
+        "latest": "7.3.21"
+      },
+      {
+        "cycle": "7.2",
+        "eol": "2007-02-04",
+        "releaseDate": "2002-02-04",
+        "lts": false,
+        "latest": "7.2.8"
+      },
+      {
+        "cycle": "7.1",
+        "eol": "2006-04-13",
+        "releaseDate": "2001-04-13",
+        "lts": false,
+        "latest": "7.1.3"
+      },
+      {
+        "cycle": "7.0",
+        "eol": "2005-05-08",
+        "releaseDate": "2000-05-08",
+        "lts": false,
+        "latest": "7.0.3"
+      },
+      {
+        "cycle": "6.5",
+        "eol": "2004-06-09",
+        "releaseDate": "1999-06-09",
+        "lts": false,
+        "latest": "6.5.3"
+      },
+      {
+        "cycle": "6.4",
+        "eol": "2003-10-30",
+        "releaseDate": "1998-10-30",
+        "lts": false,
+        "latest": "6.4.2"
+      },
+      {
+        "cycle": "6.3",
+        "eol": "2003-03-01",
+        "releaseDate": "1998-03-01",
+        "lts": false,
+        "latest": "6.3.2"
+      },
+      {
+        "cycle": "6.2",
+        "eol": true,
+        "releaseDate": "1997-10-02",
+        "lts": false,
+        "latest": "6.2.1"
+      },
+      {
+        "cycle": "6.1",
+        "eol": true,
+        "releaseDate": "1997-06-08",
+        "lts": false,
+        "latest": "6.1.1"
+      },
+      {
+        "cycle": "6.0",
+        "eol": true,
+        "releaseDate": "1997-01-29",
+        "lts": false,
+        "latest": "6.0"
+      }
+    ],
+    "python": [
+      {
+        "cycle": "3.15",
+        "eol": "2031-10-31",
+        "releaseDate": "2026-10-09",
+        "support": "2028-10-09",
+        "lts": false,
+        "latest": "3.15.2"
+      },
+      {
+        "cycle": "3.14",
+        "eol": "2030-10-31",
+        "releaseDate": "2025-10-07",
+        "support": "2027-10-01",
+        "lts": false,
+        "latest": "3.14.10"
+      },
+      {
+        "cycle": "3.13",
+        "eol": "2029-10-31",
+        "releaseDate": "2024-10-07",
+        "support": "2026-10-01",
+        "lts": false,
+        "latest": "3.13.18"
+      },
+      {
+        "cycle": "3.12",
+        "eol": "2028-10-31",
+        "releaseDate": "2023-10-02",
+        "support": "2025-04-02",
+        "lts": false,
+        "latest": "3.12.16"
+      },
+      {
+        "cycle": "3.11",
+        "eol": "2027-10-31",
+        "releaseDate": "2022-10-24",
+        "support": "2024-04-01",
+        "lts": false,
+        "latest": "3.11.18"
+      },
+      {
+        "cycle": "3.10",
+        "eol": "2026-10-01",
+        "releaseDate": "2021-10-04",
+        "support": "2023-04-05",
+        "lts": false,
+        "latest": "3.10.22"
+      },
+      {
+        "cycle": "3.9",
+        "eol": "2025-10-31",
+        "releaseDate": "2020-10-05",
+        "support": "2022-05-17",
+        "lts": false,
+        "latest": "3.9.25"
+      },
+      {
+        "cycle": "3.8",
+        "eol": "2024-10-07",
+        "releaseDate": "2019-10-14",
+        "support": "2021-05-03",
+        "lts": false,
+        "latest": "3.8.20"
+      },
+      {
+        "cycle": "3.7",
+        "eol": "2023-06-27",
+        "releaseDate": "2018-06-27",
+        "support": "2020-06-27",
+        "lts": false,
+        "latest": "3.7.17"
+      },
+      {
+        "cycle": "3.6",
+        "eol": "2021-12-23",
+        "releaseDate": "2016-12-23",
+        "support": "2018-12-24",
+        "lts": false,
+        "latest": "3.6.15"
+      },
+      {
+        "cycle": "3.5",
+        "eol": "2020-09-30",
+        "releaseDate": "2015-09-13",
+        "support": false,
+        "lts": false,
+        "latest": "3.5.10"
+      },
+      {
+        "cycle": "3.4",
+        "eol": "2019-03-18",
+        "releaseDate": "2014-03-16",
+        "support": false,
+        "lts": false,
+        "latest": "3.4.10"
+      },
+      {
+        "cycle": "3.3",
+        "eol": "2017-09-29",
+        "releaseDate": "2012-09-29",
+        "support": false,
+        "lts": false,
+        "latest": "3.3.7"
+      },
+      {
+        "cycle": "3.2",
+        "eol": "2016-02-20",
+        "releaseDate": "2011-02-20",
+        "support": false,
+        "lts": false,
+        "latest": "3.2.6"
+      },
+      {
+        "cycle": "2.7",
+        "eol": "2020-01-01",
+        "releaseDate": "2010-07-03",
+        "support": false,
+        "lts": false,
+        "latest": "2.7.18"
+      },
+      {
+        "cycle": "3.1",
+        "eol": "2012-04-09",
+        "releaseDate": "2009-06-27",
+        "support": false,
+        "lts": false,
+        "latest": "3.1.5"
+      },
+      {
+        "cycle": "3.0",
+        "eol": "2009-06-27",
+        "releaseDate": "2008-12-03",
+        "support": false,
+        "lts": false,
+        "latest": "3.0.1"
+      },
+      {
+        "cycle": "2.6",
+        "eol": "2013-10-29",
+        "releaseDate": "2008-10-01",
+        "support": false,
+        "lts": false,
+        "latest": "2.6.9"
+      },
+      {
+        "cycle": "2.5",
+        "eol": "2011-05-26",
+        "releaseDate": "2006-09-19",
+        "support": false,
+        "lts": false,
+        "latest": "2.5.6"
+      },
+      {
+        "cycle": "2.4",
+        "eol": "2008-12-19",
+        "releaseDate": "2004-11-30",
+        "support": false,
+        "lts": false,
+        "latest": "2.4.6"
+      },
+      {
+        "cycle": "2.3",
+        "eol": "2008-03-11",
+        "releaseDate": "2003-07-29",
+        "support": false,
+        "lts": false,
+        "latest": "2.3.7"
+      },
+      {
+        "cycle": "2.2",
+        "eol": "2003-05-30",
+        "releaseDate": "2001-12-21",
+        "support": false,
+        "lts": false,
+        "latest": "2.2.3"
+      },
+      {
+        "cycle": "2.1",
+        "eol": "2002-04-09",
+        "releaseDate": "2001-04-17",
+        "support": false,
+        "lts": false,
+        "latest": "2.1.3"
+      }
+    ],
+    "redis": [
+      {
+        "cycle": "8.12",
+        "eol": false,
+        "releaseDate": "2026-11-22",
+        "support": true,
+        "lts": false,
+        "latest": "8.12.0"
+      },
+      {
+        "cycle": "8.10",
+        "eol": false,
+        "releaseDate": "2026-07-29",
+        "support": "2026-11-22",
+        "lts": false,
+        "latest": "8.10.3"
+      },
+      {
+        "cycle": "8.8",
+        "eol": "2027-01-29",
+        "releaseDate": "2026-05-25",
+        "support": "2026-07-29",
+        "lts": false,
+        "latest": "8.8.4"
+      },
+      {
+        "cycle": "8.6",
+        "eol": "2026-11-25",
+        "releaseDate": "2026-02-11",
+        "support": "2026-05-25",
+        "lts": false,
+        "latest": "8.6.8"
+      },
+      {
+        "cycle": "8.4",
+        "eol": "2026-08-10",
+        "releaseDate": "2025-11-18",
+        "support": "2026-02-11",
+        "lts": false,
+        "latest": "8.4.8"
+      },
+      {
+        "cycle": "8.2",
+        "eol": "2030-09-01",
+        "releaseDate": "2025-08-04",
+        "support": "2025-11-18",
+        "lts": false,
+        "latest": "8.2.11"
+      },
+      {
+        "cycle": "8.0",
+        "eol": "2026-12-01",
+        "releaseDate": "2025-05-02",
+        "support": "2025-08-04",
+        "lts": false,
+        "latest": "8.0.6"
+      },
+      {
+        "cycle": "7.4",
+        "eol": "2029-12-01",
+        "releaseDate": "2024-07-29",
+        "support": "2025-05-02",
+        "lts": false,
+        "latest": "7.4.12"
+      },
+      {
+        "cycle": "7.2",
+        "eol": "2029-12-01",
+        "releaseDate": "2023-08-15",
+        "support": "2024-07-29",
+        "lts": false,
+        "latest": "7.2.17"
+      },
+      {
+        "cycle": "7.0",
+        "eol": "2024-07-29",
+        "releaseDate": "2022-04-27",
+        "support": "2023-08-15",
+        "lts": false,
+        "latest": "7.0.15"
+      },
+      {
+        "cycle": "6.2",
+        "eol": "2027-04-01",
+        "releaseDate": "2021-02-22",
+        "support": "2022-04-27",
+        "lts": false,
+        "latest": "6.2.24"
+      },
+      {
+        "cycle": "6.0",
+        "eol": "2022-05-31",
+        "releaseDate": "2020-04-30",
+        "support": "2021-02-22",
+        "lts": false,
+        "latest": "6.0.20"
+      },
+      {
+        "cycle": "5.0",
+        "eol": "2022-04-27",
+        "releaseDate": "2018-10-17",
+        "support": "2020-04-30",
+        "lts": false,
+        "latest": "5.0.14"
+      }
+    ],
+    "ruby": [
+      {
+        "cycle": "4.0",
+        "eol": "2029-03-31",
+        "releaseDate": "2025-12-25",
+        "lts": false,
+        "latest": "4.0.10",
+        "link": "https://github.com/ruby/ruby/releases/tag/v__LATEST__"
+      },
+      {
+        "cycle": "3.4",
+        "eol": "2028-03-31",
+        "releaseDate": "2024-12-24",
+        "lts": false,
+        "latest": "3.4.13"
+      },
+      {
+        "cycle": "3.3",
+        "eol": "2027-03-31",
+        "releaseDate": "2023-12-25",
+        "lts": false,
+        "latest": "3.3.14"
+      },
+      {
+        "cycle": "3.2",
+        "eol": "2026-03-31",
+        "releaseDate": "2022-12-25",
+        "lts": false,
+        "latest": "3.2.11"
+      },
+      {
+        "cycle": "3.1",
+        "eol": "2025-03-26",
+        "releaseDate": "2021-12-25",
+        "lts": false,
+        "latest": "3.1.7"
+      },
+      {
+        "cycle": "3.0",
+        "eol": "2024-04-23",
+        "releaseDate": "2020-12-25",
+        "lts": false,
+        "latest": "3.0.7"
+      },
+      {
+        "cycle": "2.7",
+        "eol": "2023-03-31",
+        "releaseDate": "2019-12-25",
+        "lts": false,
+        "latest": "2.7.8"
+      },
+      {
+        "cycle": "2.6",
+        "eol": "2022-03-31",
+        "releaseDate": "2018-12-25",
+        "lts": false,
+        "latest": "2.6.10"
+      },
+      {
+        "cycle": "2.5",
+        "eol": "2021-03-31",
+        "releaseDate": "2017-12-25",
+        "lts": false,
+        "latest": "2.5.9"
+      },
+      {
+        "cycle": "2.4",
+        "eol": "2020-03-31",
+        "releaseDate": "2016-12-23",
+        "lts": false,
+        "latest": "2.4.10"
+      },
+      {
+        "cycle": "2.3",
+        "eol": "2019-03-31",
+        "releaseDate": "2015-12-24",
+        "lts": false,
+        "latest": "2.3.8"
+      },
+      {
+        "cycle": "2.2",
+        "eol": "2018-03-31",
+        "releaseDate": "2014-12-25",
+        "lts": false,
+        "latest": "2.2.10"
+      },
+      {
+        "cycle": "2.1",
+        "eol": "2017-03-31",
+        "releaseDate": "2013-12-25",
+        "lts": false,
+        "latest": "2.1.10"
+      },
+      {
+        "cycle": "2.0.0",
+        "eol": "2016-02-24",
+        "releaseDate": "2013-02-24",
+        "lts": false,
+        "latest": "2.0.0p648"
+      },
+      {
+        "cycle": "1.9.3",
+        "eol": "2015-02-23",
+        "releaseDate": "2011-10-30",
+        "lts": false,
+        "latest": "1.9.3p551"
+      },
+      {
+        "cycle": "1.8",
+        "eol": "2013-06-30",
+        "releaseDate": "2003-08-04",
+        "lts": false,
+        "latest": "1.8.7p374"
+      }
+    ],
+    "ubuntu": [
+      {
+        "cycle": "26.10",
+        "eol": "2027-07-15",
+        "releaseDate": "2026-10-15",
+        "support": "2027-07-15",
+        "lts": false,
+        "latest": "26.10"
+      },
+      {
+        "cycle": "26.04",
+        "eol": "2031-05-29",
+        "releaseDate": "2026-04-23",
+        "support": "2031-05-29",
+        "lts": true,
+        "latest": "26.04.1"
+      },
+      {
+        "cycle": "25.10",
+        "eol": "2026-07-01",
+        "releaseDate": "2025-10-09",
+        "support": "2026-07-01",
+        "lts": false,
+        "latest": "25.10"
+      },
+      {
+        "cycle": "25.04",
+        "eol": "2026-01-17",
+        "releaseDate": "2025-04-17",
+        "support": "2026-01-17",
+        "lts": false,
+        "latest": "25.04"
+      },
+      {
+        "cycle": "24.10",
+        "eol": "2025-07-10",
+        "releaseDate": "2024-10-10",
+        "support": "2025-07-10",
+        "lts": false,
+        "latest": "24.10"
+      },
+      {
+        "cycle": "24.04",
+        "eol": "2029-05-31",
+        "releaseDate": "2024-04-25",
+        "support": "2029-05-31",
+        "lts": true,
+        "latest": "24.04.5"
+      },
+      {
+        "cycle": "23.10",
+        "eol": "2024-07-12",
+        "releaseDate": "2023-10-12",
+        "support": "2024-07-12",
+        "lts": false,
+        "latest": "23.10"
+      },
+      {
+        "cycle": "23.04",
+        "eol": "2024-01-20",
+        "releaseDate": "2023-04-20",
+        "support": "2024-01-20",
+        "lts": false,
+        "latest": "23.04"
+      },
+      {
+        "cycle": "22.10",
+        "eol": "2023-07-20",
+        "releaseDate": "2022-10-20",
+        "support": "2023-07-20",
+        "lts": false,
+        "latest": "22.10"
+      },
+      {
+        "cycle": "22.04",
+        "eol": "2027-06-01",
+        "releaseDate": "2022-04-21",
+        "support": "2024-09-30",
+        "lts": true,
+        "latest": "22.04.5"
+      },
+      {
+        "cycle": "21.10",
+        "eol": "2022-07-14",
+        "releaseDate": "2021-10-14",
+        "support": "2022-07-14",
+        "lts": false,
+        "latest": "21.10"
+      },
+      {
+        "cycle": "21.04",
+        "eol": "2022-01-20",
+        "releaseDate": "2021-04-22",
+        "support": "2022-01-20",
+        "lts": false,
+        "latest": "21.04"
+      },
+      {
+        "cycle": "20.10",
+        "eol": "2021-07-22",
+        "releaseDate": "2020-10-22",
+        "support": "2021-07-22",
+        "lts": false,
+        "latest": "20.10"
+      },
+      {
+        "cycle": "20.04",
+        "eol": "2025-05-31",
+        "releaseDate": "2020-04-23",
+        "support": "2022-10-01",
+        "lts": true,
+        "latest": "20.04.6"
+      },
+      {
+        "cycle": "19.10",
+        "eol": "2020-07-06",
+        "releaseDate": "2019-10-17",
+        "support": "2020-07-06",
+        "lts": false,
+        "latest": "19.10"
+      },
+      {
+        "cycle": "19.04",
+        "eol": "2020-01-23",
+        "releaseDate": "2019-04-18",
+        "support": "2020-01-23",
+        "lts": false,
+        "latest": "19.04"
+      },
+      {
+        "cycle": "18.10",
+        "eol": "2019-07-18",
+        "releaseDate": "2018-10-18",
+        "support": "2019-07-18",
+        "lts": false,
+        "latest": "18.10"
+      },
+      {
+        "cycle": "18.04",
+        "eol": "2023-05-31",
+        "releaseDate": "2018-04-26",
+        "support": "2023-05-31",
+        "lts": true,
+        "latest": "18.04.6"
+      },
+      {
+        "cycle": "17.10",
+        "eol": "2018-07-19",
+        "releaseDate": "2017-10-19",
+        "support": "2018-07-19",
+        "lts": false,
+        "latest": "17.10"
+      },
+      {
+        "cycle": "17.04",
+        "eol": "2018-01-13",
+        "releaseDate": "2017-04-13",
+        "support": "2018-01-13",
+        "lts": false,
+        "latest": "17.04"
+      },
+      {
+        "cycle": "16.10",
+        "eol": "2017-07-20",
+        "releaseDate": "2016-10-13",
+        "support": "2017-07-20",
+        "lts": false,
+        "latest": "16.10"
+      },
+      {
+        "cycle": "16.04",
+        "eol": "2021-04-02",
+        "releaseDate": "2016-04-21",
+        "support": "2021-04-02",
+        "lts": true,
+        "latest": "16.04.7"
+      },
+      {
+        "cycle": "15.10",
+        "eol": "2016-07-28",
+        "releaseDate": "2015-10-22",
+        "support": "2016-07-28",
+        "lts": false,
+        "latest": "15.10"
+      },
+      {
+        "cycle": "15.04",
+        "eol": "2016-02-04",
+        "releaseDate": "2015-04-23",
+        "support": "2016-02-04",
+        "lts": false,
+        "latest": "15.04"
+      },
+      {
+        "cycle": "14.10",
+        "eol": "2015-07-23",
+        "releaseDate": "2014-10-23",
+        "support": "2015-07-23",
+        "lts": false,
+        "latest": "14.10"
+      },
+      {
+        "cycle": "14.04",
+        "eol": "2019-04-02",
+        "releaseDate": "2014-04-17",
+        "support": "2019-04-02",
+        "lts": true,
+        "latest": "14.04.6"
+      },
+      {
+        "cycle": "13.10",
+        "eol": "2014-07-17",
+        "releaseDate": "2013-10-17",
+        "support": "2014-07-17",
+        "lts": false,
+        "latest": "13.10"
+      },
+      {
+        "cycle": "13.04",
+        "eol": "2014-01-27",
+        "releaseDate": "2013-04-25",
+        "support": "2014-01-27",
+        "lts": false,
+        "latest": "13.04"
+      },
+      {
+        "cycle": "12.10",
+        "eol": "2014-05-16",
+        "releaseDate": "2012-10-18",
+        "support": "2014-05-16",
+        "lts": false,
+        "latest": "12.10"
+      },
+      {
+        "cycle": "12.04",
+        "eol": "2017-04-28",
+        "releaseDate": "2012-04-26",
+        "support": "2017-04-28",
+        "lts": true,
+        "latest": "12.04.5"
+      },
+      {
+        "cycle": "11.10",
+        "eol": "2013-05-09",
+        "releaseDate": "2011-10-13",
+        "support": "2013-05-09",
+        "lts": false,
+        "latest": "11.10"
+      },
+      {
+        "cycle": "11.04",
+        "eol": "2012-10-28",
+        "releaseDate": "2011-04-28",
+        "support": "2012-10-28",
+        "lts": false,
+        "latest": "11.04"
+      },
+      {
+        "cycle": "10.10",
+        "eol": "2012-04-10",
+        "releaseDate": "2010-10-10",
+        "support": "2012-04-10",
+        "lts": false,
+        "latest": "10.10"
+      },
+      {
+        "cycle": "10.04",
+        "eol": "2013-05-09",
+        "releaseDate": "2010-04-29",
+        "support": "2013-05-09",
+        "lts": true,
+        "latest": "10.04.4"
+      },
+      {
+        "cycle": "9.10",
+        "eol": "2011-04-30",
+        "releaseDate": "2009-10-29",
+        "support": "2011-04-30",
+        "lts": false,
+        "latest": "9.10"
+      },
+      {
+        "cycle": "9.04",
+        "eol": "2010-10-23",
+        "releaseDate": "2009-04-23",
+        "support": "2010-10-23",
+        "lts": false,
+        "latest": "9.04"
+      },
+      {
+        "cycle": "8.10",
+        "eol": "2010-04-30",
+        "releaseDate": "2008-10-30",
+        "support": "2010-04-30",
+        "lts": false,
+        "latest": "8.10"
+      },
+      {
+        "cycle": "8.04",
+        "eol": "2013-05-09",
+        "releaseDate": "2008-04-24",
+        "support": "2013-05-09",
+        "lts": true,
+        "latest": "8.04.4"
+      },
+      {
+        "cycle": "7.10",
+        "eol": "2009-04-18",
+        "releaseDate": "2007-10-18",
+        "support": "2009-04-18",
+        "lts": false,
+        "latest": "7.10"
+      },
+      {
+        "cycle": "7.04",
+        "eol": "2008-10-19",
+        "releaseDate": "2007-04-19",
+        "support": "2008-10-19",
+        "lts": false,
+        "latest": "7.04"
+      },
+      {
+        "cycle": "6.10",
+        "eol": "2008-04-26",
+        "releaseDate": "2006-10-26",
+        "support": "2006-10-26",
+        "lts": false,
+        "latest": "6.10"
+      },
+      {
+        "cycle": "6.06",
+        "eol": "2011-06-01",
+        "releaseDate": "2006-06-01",
+        "support": "2011-06-01",
+        "lts": true,
+        "latest": "6.06.2"
+      },
+      {
+        "cycle": "5.10",
+        "eol": "2007-04-13",
+        "releaseDate": "2005-10-12",
+        "support": "2007-04-13",
+        "lts": false,
+        "latest": "5.10"
+      },
+      {
+        "cycle": "5.04",
+        "eol": "2006-10-31",
+        "releaseDate": "2005-04-08",
+        "support": "2006-10-31",
+        "lts": false,
+        "latest": "5.04"
+      },
+      {
+        "cycle": "4.10",
+        "eol": "2006-04-30",
+        "releaseDate": "2004-10-26",
+        "support": "2004-10-26",
+        "lts": false,
+        "latest": "4.10"
+      }
+    ]
+  }
+}

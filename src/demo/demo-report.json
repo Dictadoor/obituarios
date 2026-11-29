@@ -1,0 +1,380 @@
+{
+  "dataOrigin": "live",
+  "dataFetchedAt": "2026-11-29T08:28:27.014Z",
+  "today": "2026-11-29",
+  "repo": {
+    "label": "example / repo-ejemplo"
+  },
+  "generatedAt": "2026-11-29T08:28:27.189Z",
+  "obituaries": [
+    {
+      "product": "nodejs",
+      "cycle": "12",
+      "kind": "runtime",
+      "raw": [
+        "nodejs 12.22.12"
+      ],
+      "usages": [
+        {
+          "file": ".tool-versions",
+          "line": 1
+        }
+      ],
+      "label": "Node.js 12",
+      "status": "dead",
+      "eol": "2022-04-30",
+      "daysLeft": -1674,
+      "releaseDate": "2019-04-23",
+      "supportDate": "2020-10-20",
+      "latestAliveCycle": "26",
+      "sourceUrl": "https://endoflife.date/nodejs"
+    },
+    {
+      "product": "nodejs",
+      "cycle": "14",
+      "kind": "runtime",
+      "raw": [
+        "node-version: '14'",
+        "14.21",
+        "\"node\": \"14.21.3\""
+      ],
+      "usages": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "line": 8
+        },
+        {
+          "file": ".nvmrc",
+          "line": 1
+        },
+        {
+          "file": "package.json",
+          "line": 5
+        }
+      ],
+      "label": "Node.js 14",
+      "status": "dead",
+      "eol": "2023-04-30",
+      "daysLeft": -1309,
+      "releaseDate": "2020-04-21",
+      "supportDate": "2021-10-19",
+      "latestAliveCycle": "26",
+      "sourceUrl": "https://endoflife.date/nodejs"
+    },
+    {
+      "product": "python",
+      "cycle": "3.7",
+      "kind": "runtime",
+      "raw": [
+        "python-version: '3.7'",
+        "python 3.7.9",
+        "requires-python = \">=3.7\""
+      ],
+      "usages": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "line": 11
+        },
+        {
+          "file": ".tool-versions",
+          "line": 2
+        },
+        {
+          "file": "pyproject.toml",
+          "line": 2
+        }
+      ],
+      "label": "Python 3.7",
+      "status": "dead",
+      "eol": "2023-06-27",
+      "daysLeft": -1251,
+      "releaseDate": "2018-06-27",
+      "supportDate": "2020-06-27",
+      "latestAliveCycle": "3.15",
+      "sourceUrl": "https://endoflife.date/python"
+    },
+    {
+      "product": "go",
+      "cycle": "1.19",
+      "kind": "runtime",
+      "raw": [
+        "golang 1.19.13"
+      ],
+      "usages": [
+        {
+          "file": ".tool-versions",
+          "line": 4
+        }
+      ],
+      "label": "Go 1.19",
+      "status": "dead",
+      "eol": "2023-09-06",
+      "daysLeft": -1180,
+      "releaseDate": "2022-08-02",
+      "supportDate": null,
+      "latestAliveCycle": "1.27",
+      "sourceUrl": "https://endoflife.date/go"
+    },
+    {
+      "product": "nodejs",
+      "cycle": "16",
+      "kind": "runtime",
+      "raw": [
+        "FROM node:16-alpine AS build",
+        "\"node\": \"16.x\""
+      ],
+      "usages": [
+        {
+          "file": "Dockerfile",
+          "line": 1
+        },
+        {
+          "file": "package.json",
+          "line": 4
+        }
+      ],
+      "label": "Node.js 16",
+      "status": "dead",
+      "eol": "2023-09-11",
+      "daysLeft": -1175,
+      "releaseDate": "2021-04-20",
+      "supportDate": "2022-10-18",
+      "latestAliveCycle": "26",
+      "sourceUrl": "https://endoflife.date/nodejs"
+    },
+    {
+      "product": "ai-model",
+      "cycle": "text-davinci-003",
+      "kind": "model",
+      "raw": [
+        "text-davinci-003"
+      ],
+      "usages": [
+        {
+          "file": "src/api.ts",
+          "line": 2
+        }
+      ],
+      "label": "AI model · text-davinci-003",
+      "status": "dead",
+      "eol": "2024-01-04",
+      "daysLeft": -1060,
+      "releaseDate": null,
+      "supportDate": null,
+      "latestAliveCycle": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "product": "ruby",
+      "cycle": "3.0",
+      "kind": "runtime",
+      "raw": [
+        "ruby 3.0.5"
+      ],
+      "usages": [
+        {
+          "file": ".tool-versions",
+          "line": 3
+        }
+      ],
+      "label": "Ruby 3.0",
+      "status": "dead",
+      "eol": "2024-04-23",
+      "daysLeft": -950,
+      "releaseDate": "2020-12-25",
+      "supportDate": null,
+      "latestAliveCycle": "4.0",
+      "sourceUrl": "https://endoflife.date/ruby"
+    },
+    {
+      "product": "python",
+      "cycle": "3.8",
+      "kind": "base-image",
+      "raw": [
+        "FROM python:3.8-slim"
+      ],
+      "usages": [
+        {
+          "file": "Dockerfile",
+          "line": 4
+        }
+      ],
+      "label": "Python 3.8",
+      "status": "dead",
+      "eol": "2024-10-07",
+      "daysLeft": -783,
+      "releaseDate": "2019-10-14",
+      "supportDate": "2021-05-03",
+      "latestAliveCycle": "3.15",
+      "sourceUrl": "https://endoflife.date/python"
+    },
+    {
+      "product": "ai-model",
+      "cycle": "claude-instant-1.2",
+      "kind": "model",
+      "raw": [
+        "claude-instant-1.2"
+      ],
+      "usages": [
+        {
+          "file": "src/legacy.py",
+          "line": 1
+        }
+      ],
+      "label": "AI model · claude-instant-1.2",
+      "status": "dead",
+      "eol": "2024-11-06",
+      "daysLeft": -753,
+      "releaseDate": null,
+      "supportDate": null,
+      "latestAliveCycle": null,
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "product": "ubuntu",
+      "cycle": "20.04",
+      "kind": "base-image",
+      "raw": [
+        "runs-on: ubuntu-20.04",
+        "FROM ubuntu:20.04"
+      ],
+      "usages": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "line": 4
+        },
+        {
+          "file": "Dockerfile",
+          "line": 6
+        }
+      ],
+      "label": "Ubuntu 20.04",
+      "status": "dead",
+      "eol": "2025-05-31",
+      "daysLeft": -547,
+      "releaseDate": "2020-04-23",
+      "supportDate": "2022-10-01",
+      "latestAliveCycle": "26.10",
+      "sourceUrl": "https://endoflife.date/ubuntu"
+    },
+    {
+      "product": "ai-model",
+      "cycle": "gpt-3.5-turbo",
+      "kind": "model",
+      "raw": [
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo"
+      ],
+      "usages": [
+        {
+          "file": "src/api.ts",
+          "line": 1
+        },
+        {
+          "file": "src/api.ts",
+          "line": 3
+        }
+      ],
+      "label": "AI model · gpt-3.5-turbo",
+      "status": "dead",
+      "eol": "2026-10-23",
+      "daysLeft": -37,
+      "releaseDate": null,
+      "supportDate": null,
+      "latestAliveCycle": null,
+      "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "product": "aws-lambda",
+      "cycle": "python3.8",
+      "kind": "runtime",
+      "raw": [
+        "Runtime.PYTHON_3_8",
+        "runtime: python3.8"
+      ],
+      "usages": [
+        {
+          "file": "infra/app.ts",
+          "line": 8
+        },
+        {
+          "file": "serverless.yml",
+          "line": 7
+        }
+      ],
+      "label": "AWS Lambda · python3.8",
+      "status": "endangered",
+      "eol": "2027-08-31",
+      "daysLeft": 275,
+      "releaseDate": "2019-11-18",
+      "supportDate": "2024-10-14",
+      "latestAliveCycle": "python3.14",
+      "sourceUrl": "https://endoflife.date/aws-lambda"
+    },
+    {
+      "product": "aws-lambda",
+      "cycle": "nodejs16.x",
+      "kind": "runtime",
+      "raw": [
+        "Runtime.NODEJS_16_X",
+        "Runtime: nodejs16.x"
+      ],
+      "usages": [
+        {
+          "file": "infra/app.ts",
+          "line": 4
+        },
+        {
+          "file": "template.yaml",
+          "line": 5
+        }
+      ],
+      "label": "AWS Lambda · nodejs16.x",
+      "status": "endangered",
+      "eol": "2027-08-31",
+      "daysLeft": 275,
+      "releaseDate": "2022-05-12",
+      "supportDate": "2024-06-12",
+      "latestAliveCycle": "nodejs24.x",
+      "sourceUrl": "https://endoflife.date/aws-lambda"
+    },
+    {
+      "product": "aws-lambda",
+      "cycle": "nodejs14.x",
+      "kind": "runtime",
+      "raw": [
+        "runtime = \"nodejs14.x\"",
+        "runtime: nodejs14.x"
+      ],
+      "usages": [
+        {
+          "file": "infra/main.tf",
+          "line": 2
+        },
+        {
+          "file": "serverless.yml",
+          "line": 4
+        }
+      ],
+      "label": "AWS Lambda · nodejs14.x",
+      "status": "endangered",
+      "eol": "2027-08-31",
+      "daysLeft": 275,
+      "releaseDate": "2021-02-03",
+      "supportDate": "2023-12-04",
+      "latestAliveCycle": "nodejs24.x",
+      "sourceUrl": "https://endoflife.date/aws-lambda"
+    }
+  ],
+  "summary": {
+    "dead": 11,
+    "critical": 0,
+    "endangered": 3,
+    "alive": 0,
+    "unknown": 0
+  },
+  "headline": {
+    "title": "11 things are already dead",
+    "subtitle": "Node.js 12 and 10 more"
+  }
+}

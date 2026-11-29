@@ -10,6 +10,14 @@ function cycleData(value: unknown): Cycle[] | undefined {
   if (!Array.isArray(value)) return undefined
   return value.filter((row): row is Cycle => row && typeof row.cycle === 'string'
     && (typeof row.eol === 'boolean' || (typeof row.eol === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(row.eol))))
+    .map(({ cycle, eol, releaseDate, support, lts, latest, link }) => ({
+      cycle, eol,
+      ...(typeof releaseDate === 'string' && { releaseDate }),
+      ...((typeof support === 'string' || typeof support === 'boolean') && { support }),
+      ...((typeof lts === 'string' || typeof lts === 'boolean') && { lts }),
+      ...(typeof latest === 'string' && { latest }),
+      ...(typeof link === 'string' && { link }),
+    }))
 }
 
 export function createEolClient(options: {
