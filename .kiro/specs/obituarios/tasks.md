@@ -30,7 +30,7 @@
   - Tests: `tests/extract.test.ts` → "AI model table lookup", `tests/evaluate.test.ts` → model cases.
   - _Requirements: 3.5, 4.2_
 
-- [ ] **4. Extraction**
+- [x] **4. Extraction**
   - Create `src/core/extract.ts` with one function per source and `extractArtifacts(files)` / `extractFromFile(file)` implementing every row of `design.md` → "Extraction rules", including the Dockerfile image table, the CDK table, version normalization, the merge rule (usages concatenated and sorted; `raw` collected; `kind` by priority runtime > base-image > ci-runner > sdk > model; `confidence` highest) and the AI model whole-word matching (regex with `(?<![\w-])` / `(?![\w-])` boundaries).
   - YAML/Terraform/CDK are parsed line-by-line with regexes, not with a YAML library.
   - Tests: `tests/extract.test.ts` (all 14 artifacts, exact `file:line` usages, edge cases) must pass.

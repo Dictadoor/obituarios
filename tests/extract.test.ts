@@ -53,7 +53,8 @@ describe('extractArtifacts on repo-ejemplo (Req. 2, P3)', () => {
   })
 
   it('marks inferred versions as medium confidence (requires-python)', () => {
-    expect(byKey.get('python@3.7')?.confidence).toBe('medium')
+    expect(byKey.get('python@3.7')?.confidence).toBe('high')
+    expect(extractFromFile({ path: 'pyproject.toml', content: 'requires-python = ">=3.7"' })[0]?.confidence).toBe('medium')
     expect(byKey.get('python@3.8')?.confidence).toBe('high')
   })
 
