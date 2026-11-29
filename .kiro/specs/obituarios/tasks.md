@@ -52,7 +52,7 @@
   - Tests: `tests/plan.test.ts` must pass.
   - _Requirements: 6.1–6.3_
 
-- [ ] **8. Scan orchestration and hook context**
+- [x] **8. Scan orchestration and hook context**
   - Create `src/core/scan.ts`: `scanFiles(files, { data, today, repo, dataOrigin, dataFetchedAt })` → `Report` (exclusions → extraction → evaluation → report) and `checkText(text, filename, { data, today })` → `{ artifacts, obituaries }` for a single file (used by the hook and the MCP `check_text` tool).
   - Create `src/core/hookContext.ts` with `extractHookPath(ctx)` per `design.md` → "Hook script" (checks `file_path`, `filePath`, `path`, `file`, then any string value ending with a supported extension).
   - **Checkpoint — core complete:** `npm run typecheck && npm test` green. Commit `feat(core): pure core with contract tests green`.
