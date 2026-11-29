@@ -16,6 +16,7 @@
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
     "test": "vitest --run",
     "test:watch": "vitest",
+    "verify": "npm run typecheck && npm test -- --reporter=dot",
     "cli": "tsx src/cli/index.ts",
     "mcp": "tsx src/mcp/server.ts",
     "hook": "tsx scripts/hook-check.ts",

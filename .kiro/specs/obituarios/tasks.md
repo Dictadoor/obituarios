@@ -89,13 +89,13 @@
 
 - [ ] **12. MCP server**
   - Create `src/mcp/server.ts` with `McpServer` + `StdioServerTransport` and the three tools per `design.md` → "MCP server" (zod schemas; JSON text results; `isError` results on invalid input; product aliases accepted; temp-file cache from task 11).
-  - Verify in Kiro: `.kiro/settings/mcp.json` is already present; start a Kiro session, confirm the `obituarios` server connects and that asking *"is node 16 still supported?"* calls `check_eol`. Record the exchange (screenshot) for the write-up.
+  - Verify in Kiro: `.kiro/settings/mcp.json` is present but **disabled** until now — set `"disabled": false`, save (hot-reload), start a Kiro session, confirm the `obituarios` server connects and that asking *"is node 16 still supported?"* calls `check_eol`. Record the exchange (screenshot) for the write-up.
   - Test: `tests/mcp.test.ts` calling the tool handlers directly with fixture data.
   - _Requirements: 10.1–10.3_
 
 - [ ] **13. Kiro hook**
   - Create `scripts/hook-check.ts` per `design.md` → "Hook script" (reads STDIN, `extractHookPath`, `checkText`, prints up to 10 `☠` lines for `dead`/`critical`, always exit 0, < 5 s with cache).
-  - Verify in Kiro: with `.kiro/hooks/obituarios-on-save.json` active, ask the agent to create a `Dockerfile` with `FROM node:16-alpine`; the hook output must show the death date inline. Record it for the write-up.
+  - Verify in Kiro: `.kiro/hooks/obituarios-on-save.json` exists but is **disabled** until now — set `"enabled": true`, start a session, ask the agent to create a `Dockerfile` with `FROM node:16-alpine`; the hook output must show the death date inline. Record it for the write-up.
   - Test: `tests/hook.test.ts` already covers `extractHookPath`; add a process-level test that pipes a context JSON into `npx tsx scripts/hook-check.ts` for a temp file and asserts the `☠` line.
   - _Requirements: 11.1–11.5_
 
