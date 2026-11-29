@@ -47,7 +47,7 @@
   - Tests: `tests/report.test.ts` must pass.
   - _Requirements: 4.5, 5.2_
 
-- [ ] **7. Migration plan**
+- [x] **7. Migration plan**
   - Create `src/core/plan.ts` with `buildMigrationPlan(report)` producing the Markdown described in `design.md` → "Migration plan" (numbered sections only for `dead`/`critical`, EARS requirement, checklist derived from usages, Notes with unknowns and "Not urgent" list).
   - Tests: `tests/plan.test.ts` must pass.
   - _Requirements: 6.1–6.3_

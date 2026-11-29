@@ -18,8 +18,8 @@ const plan = buildMigrationPlan(report)
 const sections = plan.split('\n').filter((l) => /^## \d+\./.test(l))
 
 describe('buildMigrationPlan (Req. 6, P11)', () => {
-  it('has one numbered section per dead or critical obituary (9) and none for endangered', () => {
-    expect(sections).toHaveLength(9)
+  it('has one numbered section per dead or critical obituary (11) and none for endangered', () => {
+    expect(sections).toHaveLength(11)
     expect(plan).not.toMatch(/^## \d+\. .*nodejs18\.x/m)
     expect(plan).not.toMatch(/^## \d+\. .*nodejs16\.x/m)
   })
@@ -38,6 +38,9 @@ describe('buildMigrationPlan (Req. 6, P11)', () => {
   it('lists unknown items in Notes and the data origin in the header', () => {
     expect(plan).toMatch(/## Notes/)
     expect(plan).toMatch(/gpt-3\.5-turbo/)
+    const missing = { ...obituaries[0]!, status: 'unknown' as const, label: 'Untracked runtime' }
+    expect(buildMigrationPlan({ ...report, obituaries: [...obituaries, missing] }))
+      .toMatch(/## Notes\n- Unknown: Untracked runtime/)
     expect(plan).toMatch(/acme\/demo/)
     expect(plan).toMatch(/2026-11-29/)
   })
