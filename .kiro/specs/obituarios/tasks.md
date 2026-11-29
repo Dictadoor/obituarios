@@ -81,7 +81,7 @@
   - Done when: `npm run build` succeeds, the demo renders offline, scanning `?repo=` works against a public repo, keyboard-only pass, 360 px viewport without horizontal scroll, contrast ratios in the design table verified (note the measured values in the PR/commit).
   - _Requirements: 5.1–5.7, 7.1–7.3, 8.1–8.5_
 
-- [ ] **11. CLI**
+- [x] **11. CLI**
   - Create `src/cli/index.ts` (`tsx` entry; `build:node` emits to `dist-node/cli/index.js`): argument parsing, GitHub or local path input, output format and exit codes per `design.md` → "CLI"; `--plan` prints the migration plan; `--token-env` (default `GITHUB_TOKEN`); in-memory EOL cache plus `.obituarios-cache.json` in `os.tmpdir()` (TTL 24 h, shared with the hook).
   - Add a `bin` entry only if publishing to npm is planned (not required for Hito 1); document `npm run cli -- <source>` in the README.
   - Test: `tests/cli.test.ts` invoking the formatting function with a fixture report (no network).
