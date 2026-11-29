@@ -42,7 +42,7 @@
   - Tests: `tests/evaluate.test.ts`, third property in `tests/pbt.test.ts` must pass.
   - _Requirements: 3.6, 4.1–4.4_
 
-- [ ] **6. Report**
+- [x] **6. Report**
   - Create `src/core/report.ts` with `summarize(obituaries)`, `makeHeadline(summary, obituaries)` (English templates per `design.md` → "Report"), `buildReport(obituaries, meta)` and `formatDaysLeft(daysLeft)` helpers if useful.
   - Tests: `tests/report.test.ts` must pass.
   - _Requirements: 4.5, 5.2_

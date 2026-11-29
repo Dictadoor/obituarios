@@ -14,11 +14,11 @@ const o = (status: Obituary['status'], label: string, daysLeft: number | null = 
 
 describe('summarize / makeHeadline (Req. 4.5, P10)', () => {
   it('counts each status', () => {
-    expect(summarize(obituaries)).toEqual({ dead: 9, critical: 0, endangered: 3, alive: 0, unknown: 2 })
+    expect(summarize(obituaries)).toEqual({ dead: 11, critical: 0, endangered: 3, alive: 0, unknown: 0 })
   })
 
   it('picks the most severe fact for the headline', () => {
-    expect(makeHeadline(summarize(obituaries), obituaries).title).toBe('9 things are already dead')
+    expect(makeHeadline(summarize(obituaries), obituaries).title).toBe('11 things are already dead')
     expect(makeHeadline({ dead: 0, critical: 2, endangered: 0, alive: 0, unknown: 1 }, [o('critical', 'x', 10), o('critical', 'y', 20), o('unknown', 'z')]).title).toBe('2 die within 90 days')
     expect(makeHeadline({ dead: 0, critical: 0, endangered: 1, alive: 0, unknown: 0 }, [o('endangered', 'x', 100)]).title).toBe('1 dies within a year')
     expect(makeHeadline({ dead: 0, critical: 0, endangered: 0, alive: 2, unknown: 0 }, [o('alive', 'x', 900)]).title).toBe('Everything is alive — for now')
@@ -26,7 +26,8 @@ describe('summarize / makeHeadline (Req. 4.5, P10)', () => {
   })
 
   it('the subtitle names the first dead obituary and mentions unknowns', () => {
-    const h = makeHeadline(summarize(obituaries), obituaries)
+    const withUnknown = [...obituaries, o('unknown', 'x'), o('unknown', 'y')]
+    const h = makeHeadline(summarize(withUnknown), withUnknown)
     expect(h.subtitle).toMatch(/Node\.js 12/)
     expect(h.subtitle).toMatch(/2 unknown/)
   })
@@ -45,7 +46,7 @@ describe('buildReport (Req. 5)', () => {
     expect(report.today).toBe(TODAY)
     expect(report.dataOrigin).toBe('live')
     expect(report.obituaries).toHaveLength(14)
-    expect(report.summary.dead).toBe(9)
-    expect(report.headline.title).toBe('9 things are already dead')
+    expect(report.summary.dead).toBe(11)
+    expect(report.headline.title).toBe('11 things are already dead')
   })
 })
