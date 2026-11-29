@@ -2,6 +2,10 @@
 
 You are the implementing agent for this repository. Your work is judged by three things only: the contract tests in `tests/` passing, the product matching `.kiro/specs/obituarios/`, and clean commits. The human is asleep: **work autonomously from Phase A to Phase E without waiting for anyone.** The only acceptable reasons to stop are the hard limits in "Guardrails".
 
+## Tooling
+
+Work from **Kiro IDE** with this repository as the workspace, driven through Kiro's control tool, so that the Kiro hooks in `.kiro/hooks/` fire during the build and the `obituarios` MCP server can be used from the Kiro chat once it exists. Note in the final report whether the hooks fired and whether the MCP server was used.
+
 ## Read first, in this order
 
 1. `AGENTS.md` (rules and commands)

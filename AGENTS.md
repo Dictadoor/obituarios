@@ -29,6 +29,13 @@ npm run build         # typecheck + node build + vite build
 6. **`.kiro/` is part of the submission.** Keep specs, steering, hooks and MCP config in the repo and up to date; tick tasks in `tasks.md` as you complete them.
 7. **Commits**: Conventional Commits with a scope (`feat(core): …`, `fix(ui): …`, `docs: …`), one logical change per commit, `npm run typecheck && npm test` green before each one.
 
+## Tooling — this project is built from Kiro IDE
+
+- All implementation happens **inside Kiro IDE** with the workspace open on this repository, driving the implementing agent through Kiro's control tool. Do not build from a bare terminal outside Kiro.
+- Kiro's agent hooks in `.kiro/hooks/` must stay active during the build (`verify-after-task.json` runs `npm run verify` after every spec task; `obituarios-on-save.json` is enabled from task 13). If a hook does not fire during the session, say so in the report — it is evidence for the write-up.
+- Use the project's own MCP server (`obituarios`) from Kiro once task 12 enables it: ask `check_eol` while editing manifests, so the build dogfoods the product.
+- Record evidence for `docs/kiro-writeup.md`: screenshots of the hooks firing, of the MCP tool call, and of the spec tasks being executed from `tasks.md`.
+
 ## Publishing (Kiroween submission)
 
 - Public GitHub repository, MIT license at the root, `.kiro/` committed — never add it to `.gitignore`.

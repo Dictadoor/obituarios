@@ -11,7 +11,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run build:node && tsc -p tsconfig.json && vite build",
-    "build:node": "tsc -p tsconfig.node.json",
+    "build:node": "tsc -p tsconfig.node.json --noEmit && vite build --ssr src/cli/index.ts --outDir dist-node/cli",
     "preview": "vite preview",
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
     "test": "vitest --run",
