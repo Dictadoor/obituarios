@@ -24,7 +24,7 @@
   - Tests: `tests/exclude.test.ts`, `tests/pbt.test.ts` (first two properties) must pass.
   - _Requirements: 1.5, 1.6_
 
-- [ ] **3. AI model deprecation table**
+- [x] **3. AI model deprecation table**
   - Create `src/core/models.ts` with `ModelEol`, `MODEL_EOL` (the seeds listed in `design.md` → "AI model table" plus the 15 most commonly referenced retired models from OpenAI, Anthropic and Google), `findModel(idOrAlias)` and `modelCycles()` (converts the table into `Cycle[]` so `ai-model` can be evaluated like any product: `cycle = id`, `eol = date | null`; `null` means "no date published" → `unknown`, reason `no-date`).
   - Open each `source` URL and confirm the date before committing; put the retrieval date in a comment next to the entry. Never invent a date.
   - Tests: `tests/extract.test.ts` → "AI model table lookup", `tests/evaluate.test.ts` → model cases.
