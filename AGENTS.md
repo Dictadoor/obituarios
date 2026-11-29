@@ -29,6 +29,12 @@ npm run build         # typecheck + node build + vite build
 6. **`.kiro/` is part of the submission.** Keep specs, steering, hooks and MCP config in the repo and up to date; tick tasks in `tasks.md` as you complete them.
 7. **Commits**: Conventional Commits with a scope (`feat(core): …`, `fix(ui): …`, `docs: …`), one logical change per commit, `npm run typecheck && npm test` green before each one.
 
+## Publishing (Kiroween submission)
+
+- Public GitHub repository, MIT license at the root, `.kiro/` committed — never add it to `.gitignore`.
+- `git push` after every task once `origin` exists; CI (`.github/workflows/ci.yml`) and Pages (`pages.yml`) run on every push to `main`.
+- Never commit tokens: the GitHub token is only ever an environment variable (`GITHUB_TOKEN`) or a value typed into the UI and kept in the browser's `localStorage`.
+
 ## Where things live
 
 - Domain types and rules: `.kiro/specs/obituarios/design.md` (data model, extraction tables, status table, UI tokens).

@@ -58,6 +58,14 @@
   - **Checkpoint — core complete:** `npm run typecheck && npm test` green. Commit `feat(core): pure core with contract tests green`.
   - _Requirements: 11.2, 12.2_
 
+- [ ] **8a. Publish the repository on GitHub (public, MIT, `.kiro/` visible)** — do this as soon as the core is green, then push after every task
+  - Prerequisite: GitHub CLI installed and authenticated (`gh auth status`) **or** an empty public repository already created on github.com plus a remote URL. Never write tokens into files or commits.
+  - With GitHub CLI, from the repo root: `gh repo create <github-user>/obituarios --public --description "Anticipated obituaries for your dependencies — Kiroween 2026 (Costume Contest)" --source=. --remote=origin --push`. Without it: `git remote add origin git@github.com:<github-user>/obituarios.git && git push -u origin main`.
+  - Verify on the GitHub page: the About sidebar shows the **MIT** license, `.kiro/`, `AGENTS.md` and `tests/` are in the tree, and the **Actions** tab runs the `CI` workflow on `main` (typecheck + tests; it must be green once task 8 is done).
+  - Enable GitHub Pages from Actions: `gh api -X POST repos/<github-user>/obituarios/pages -f build_type=workflow` (or Settings → Pages → Source: **GitHub Actions**). The `pages.yml` workflow (already in the repo) deploys on every push to `main`; the URL is `https://<github-user>.github.io/obituarios/`. Re-verify it after task 14.4.
+  - Record the repository URL and the Pages URL in `README.md` (top) and in `docs/submission.md`.
+  - _Requirements: 7.1, 12.3_
+
 - [ ] **9. Infrastructure adapters**
   - `src/infra/github.ts`: `normalizeGithubUrl(url)` (tests in `tests/github.test.ts`), `downloadZipball({ owner, repo, ref, token, signal })` → `ArrayBuffer` using `fetch` with `Authorization` only to `api.github.com`, typed errors `GithubError { kind: 'not-found' | 'rate-limited' | 'unauthorized' | 'network' | 'too-large'; resetAt?: string }`; `unzipToFiles(buffer)` with `fflate.unzipSync`, stripping the leading `{owner}-{repo}-{sha}/` folder, rejecting > 60 MB or > 20 000 files, decoding text as UTF-8.
   - `src/infra/eol.ts`: `createEolClient({ fetch, storage, now })` with `getProduct(product)` → `{ cycles, origin: 'live' | 'cache' | 'snapshot', fetchedAt }`, `localStorage` cache `obituarios.eol.{product}` (24 h), snapshot fallback from `src/demo/eol-snapshot.json`, `getAll(products, onProgress)`.
@@ -95,7 +103,8 @@
   - 14.1 Accessibility and responsive pass (axe via browser devtools or Lighthouse), reduced-motion check, focus order; fix findings.
   - 14.2 README (English): pitch, screenshots/GIF, usage (web, CLI, MCP, hook), data sources and their licences, limitations (AI model dates curated; no npm package EOL), "How Kiro was used" (specs, steering, hooks, MCP, PBT — with real examples), licence.
   - 14.3 `docs/kiro-writeup.md`: answer the seven official prompts (vibe coding, custom agents, hooks, spec-driven vs vibe coding, steering, MCP, PBT, powers) with concrete evidence from git history and Kiro sessions.
-  - 14.4 Deploy to GitHub Pages (GitHub Actions workflow `pages.yml` using `actions/deploy-pages`), verify the public URL on a phone, regenerate the demo snapshot on deployment day.
+  - 14.4 GitHub Pages: the `pages.yml` workflow is already in `.github/workflows/` and deploys `dist/` on every push to `main`; confirm Pages is enabled (task 8a), verify the public URL on a phone, regenerate the demo snapshot on deployment day (`npm run demo:snapshot`, commit, push).
+  - 14.4b Final repository checks against the Official Rules: public repo on **GitHub**, MIT license visible in About, `/.kiro` at the root (never in `.gitignore`), every text in English, README instructions let a judge run it in 5 minutes, no secrets in history (`git log -p | grep -i token`).
   - 14.5 Record the 3-minute demo video (English; script in `docs/video-script.md`): problem (0:00–0:25) → live scan of a real repo (0:25–1:20) → MCP warning + hook in Kiro (1:20–2:10) → migration plan → specs/steering in `.kiro` (2:10–2:50) → closing (2:50–3:00).
   - 14.6 Devpost submission: public GitHub URL, functional URL, video URL (YouTube, public), text description, category **Costume Contest**, write-up link, bonus categories (blog post, social post starting with `#KiroweenHackathon26`, Ghost of Kiroween Past if applicable).
   - _Requirements: 12.3_
@@ -113,12 +122,13 @@
     { "id": 3, "tasks": ["5"] },
     { "id": 4, "tasks": ["6", "7"] },
     { "id": 5, "tasks": ["8"] },
-    { "id": 6, "tasks": ["9"] },
-    { "id": 7, "tasks": ["10.1", "10.4", "11"] },
-    { "id": 8, "tasks": ["10.2", "12"] },
-    { "id": 9, "tasks": ["10.3", "13"] },
-    { "id": 10, "tasks": ["14.1", "14.2", "14.3"] },
-    { "id": 11, "tasks": ["14.4"] },
+    { "id": 6, "tasks": ["8a"] },
+    { "id": 7, "tasks": ["9"] },
+    { "id": 8, "tasks": ["10.1", "10.4", "11"] },
+    { "id": 9, "tasks": ["10.2", "12"] },
+    { "id": 10, "tasks": ["10.3", "13"] },
+    { "id": 11, "tasks": ["14.1", "14.2", "14.3"] },
+    { "id": 12, "tasks": ["14.4", "14.4b"] },
     { "id": 12, "tasks": ["14.5"] },
     { "id": 13, "tasks": ["14.6"] }
   ]
@@ -130,6 +140,7 @@
 | Day | Tasks | Goal |
 |---|---|---|
 | Sun 29 (today) | 1–8 | Pure core green with the contract tests; commit |
+| Mon 30 (morning) | 8a | Public repo on GitHub, CI green, Pages enabled |
 | Mon 30 | 9–11 | UI works end to end on a public repo; CLI |
 | Tue 1 | 12–13, 10.3 | MCP + hook verified inside Kiro; visual polish |
 | Wed 2 | 14.1–14.4 | Accessibility, README, write-up, deploy, video recorded |
