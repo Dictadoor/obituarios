@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-node/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+# .kiro/ is versioned on purpose: specs, steering and hooks are part of the Kiroween submission.

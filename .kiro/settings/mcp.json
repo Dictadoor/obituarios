@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "obituarios": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/server.ts"],
+      "autoApprove": ["check_eol", "check_text"]
+    }
+  }
+}

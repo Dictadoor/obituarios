@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Obituarios: verify after every spec task",
+      "description": "Runs the type check and the contract tests after each Kiro spec task so a task is only done when the gates pass.",
+      "trigger": "PostTaskExec",
+      "action": {
+        "type": "command",
+        "command": "npm run typecheck && npm test -- --reporter=dot"
+      },
+      "timeout": 300
+    }
+  ]
+}

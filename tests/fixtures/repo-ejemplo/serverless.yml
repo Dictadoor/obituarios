@@ -1,0 +1,8 @@
+service: demo
+provider:
+  name: aws
+  runtime: nodejs14.x
+functions:
+  api:
+    runtime: python3.8
+    handler: src/api.handler

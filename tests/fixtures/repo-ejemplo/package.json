@@ -1,0 +1,7 @@
+{
+  "name": "demo-dying",
+  "version": "1.0.0",
+  "engines": { "node": "16.x" },
+  "volta": { "node": "14.21.3" },
+  "scripts": { "start": "node src/index.js" }
+}

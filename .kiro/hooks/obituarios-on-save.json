@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Obituarios: print death dates of what the agent just wrote",
+      "description": "When the agent saves a manifest, Dockerfile, workflow or IaC file, run the Obituarios checker on that file and print the runtimes/models with their death dates so the agent (and the developer) see them inline.",
+      "trigger": "PostFileSave",
+      "matcher": "(^|/)(Dockerfile[^/]*|package\\.json|\\.nvmrc|\\.node-version|\\.tool-versions|mise\\.toml|\\.python-version|pyproject\\.toml|go\\.mod|Gemfile|global\\.json|serverless\\.ya?ml|template\\.ya?ml|[^/]+\\.tf|\\.github/workflows/[^/]+\\.ya?ml|[^/]+\\.(ts|js|py|rb|go))$",
+      "action": {
+        "type": "command",
+        "command": "npm run hook -- --stdin"
+      },
+      "timeout": 30
+    }
+  ]
+}
