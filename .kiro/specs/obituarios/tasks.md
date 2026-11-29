@@ -14,7 +14,7 @@
 
 ## Tasks
 
-- [ ] **1. Core types and product metadata**
+- [x] **1. Core types and product metadata**
   - Create `src/core/types.ts` with `Product`, `SourceFile`, `Usage`, `ArtifactKind`, `Confidence`, `Artifact`, `Cycle`, `Status`, `Obituary`, `Summary`, `Report`, `ReportMeta` exactly as in `design.md` → "Data model" (note `Artifact.raw: string[]`).
   - Create `src/core/products.ts`: `PRODUCT_LABELS` (nodejs → "Node.js", python → "Python", aws-lambda → "AWS Lambda", go → "Go", ruby → "Ruby", dotnet → ".NET", php → "PHP", ubuntu → "Ubuntu", debian → "Debian", amazon-linux → "Amazon Linux", centos → "CentOS", oracle-jdk → "Oracle JDK", amazon-corretto → "Amazon Corretto", kubernetes → "Kubernetes", redis → "Redis", postgresql → "PostgreSQL", nginx → "nginx", ai-model → "AI model"), `productLabel(product, cycle)` (e.g. "Node.js 16", "AWS Lambda · nodejs18.x", "AI model · text-davinci-003"), `eolUrl(product)`, `productAliases` (`node` → nodejs, `lambda` → aws-lambda, `golang` → go, `jdk`/`java` → oracle-jdk) and `normalizeCycle(cycle)` (strip leading `v`, trailing `.x`).
   - _Requirements: 2.2, 3.6, 4.3_
