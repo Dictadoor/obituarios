@@ -19,7 +19,7 @@
   - Create `src/core/products.ts`: `PRODUCT_LABELS` (nodejs → "Node.js", python → "Python", aws-lambda → "AWS Lambda", go → "Go", ruby → "Ruby", dotnet → ".NET", php → "PHP", ubuntu → "Ubuntu", debian → "Debian", amazon-linux → "Amazon Linux", centos → "CentOS", oracle-jdk → "Oracle JDK", amazon-corretto → "Amazon Corretto", kubernetes → "Kubernetes", redis → "Redis", postgresql → "PostgreSQL", nginx → "nginx", ai-model → "AI model"), `productLabel(product, cycle)` (e.g. "Node.js 16", "AWS Lambda · nodejs18.x", "AI model · text-davinci-003"), `eolUrl(product)`, `productAliases` (`node` → nodejs, `lambda` → aws-lambda, `golang` → go, `jdk`/`java` → oracle-jdk) and `normalizeCycle(cycle)` (strip leading `v`, trailing `.x`).
   - _Requirements: 2.2, 3.6, 4.3_
 
-- [ ] **2. Exclusions**
+- [x] **2. Exclusions**
   - Create `src/core/exclude.ts` with `isExcluded(path, sizeBytes, head)` and `applyExclusions(files)` per `design.md` → "Exclusions" (exact segment match for directories; `*.lock`, `*.min.js`, `*.min.css`, `*.map`; size > 1 MB; NUL byte in the first 8 000 bytes).
   - Tests: `tests/exclude.test.ts`, `tests/pbt.test.ts` (first two properties) must pass.
   - _Requirements: 1.5, 1.6_
